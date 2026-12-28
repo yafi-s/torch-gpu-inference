@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Torch · GPU Inference</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <svg id="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="scope" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9 0h7"/></symbol>
+    <symbol id="gpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h3v16H6Zm9 0h3v16h-3Z" fill="currentColor"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="clear" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+    <symbol id="restart" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></symbol>
+    <symbol id="copyIcon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 5V3H4v13h1"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M4 6h1m4 0h11M4 12h1m4 0h15M4 18h1m4 0h8"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <div class="brand">
+        <svg viewBox="0 0 32 36" width="30" height="34" aria-hidden="true">
+          <path fill="#ff763c" d="M3 26Q-1 18 7 11L20 0q2 6-3 11L8 19q-4 4-2 11Z"/>
+          <path fill="#ff9c53" d="M8 32q-4-6 2-12l10-9q3-3 3-6 8 7 0 15l-9 8q-3 3-1 7Z"/>
+          <path fill="#ff5629" d="M15 36q-2-3 2-7l9-8q3-3 3-6 7 18-14 21Z"/>
+        </svg>
+        <strong>Torch</strong><span>GPU Inference</span>
+      </div>
+      <nav aria-label="Dashboard">
+        <button id="monitorTab" aria-pressed="true"><svg><use href="#scope"/></svg>Monitor</button>
+        <button id="decisionTab" aria-pressed="false" hidden><svg><use href="#tune"/></svg>Scheduler</button>
+        <button id="labTab" aria-pressed="false"><svg><use href="#terminal"/></svg>Playground</button>
+      </nav>
+      <div class="connection"><span id="status" role="status">Connecting</span><span id="uptime" title="Engine uptime">—</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to view inference telemetry.</noscript>
+    <div id="offline" role="alert" hidden></div>
+    <section class="intro">
+      <div class="identity">
+        <h1 id="model">Inference monitor</h1>
+        <div class="meta"><svg><use href="#gpu"/></svg><span id="device">Waiting for engine</span><i></i><span id="dtype">—</span><i></i><span id="context">—</span></div>
+      </div>
+      <div id="controls" class="actions">
+        <label class="selectbox"><svg><use href="#tune"/></svg>Scheduler
+          <select id="policy" aria-label="Scheduling policy" disabled>
+            <option value="fifo">FIFO</option><option value="prefix">Prefix</option><option value="adaptive">Adaptive</option>
+          </select><svg><use href="#down"/></svg>
+        </label>
+        <button id="launch" class="primary" disabled><svg><use href="#play"/></svg>Run workload</button>
+      </div>
+      <div id="transport" class="actions" hidden>
+        <span id="tracePolicy"></span>
+        <button id="toggleReplay" class="primary icon" aria-label="Play trace"><svg><use href="#play"/></svg></button>
+        <input type="range" id="seek" aria-label="Trace frame" min="0" max="0" value="0">
+        <span id="elapsed"></span>
+        <select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+      </div>
+    </section>
+
+    <div id="monitor">
+      <div class="panels">
+        <section class="panel performance">
+          <div class="bar">
+            <h2><svg><use href="#scope"/></svg>Performance</h2>
+            <div class="segments" id="windows" role="group" aria-label="Time window">
+              <button data-seconds="15" aria-pressed="false">15s</button>
+              <button data-seconds="60" aria-pressed="true">1m</button>
+              <button data-seconds="Infinity" aria-pressed="false" title="All samples retained in this snapshot">All</button>
+            </div>
+          </div>
+          <div class="readouts">
+            <div><div class="legend" title="Generated tokens per second over the latest three seconds"><b class="flame"></b>Throughput</div><strong id="throughput">—</strong> tok/s</div>
+            <div><div class="legend" title="Time from submission to first token, including queue time"><b class="teal"></b>First token <small>P95</small></div><strong id="latency">—</strong> ms</div>
+          </div>
+          <div class="plot" id="plot">
+            <svg id="chart" role="img" aria-label="Throughput and time to first token"></svg>
+            <div id="chartMessage" class="empty">Waiting for samples</div>
+            <div id="chartTip" class="tip" hidden></div>
+          </div>
+          <div class="foot">
+            <span title="Median time to first token">TTFT p50 <strong id="ttft">—</strong></span>
+            <span title="Median time per output token">TPOT p50 <strong id="tpot">—</strong></span>
+            <span>Generated <strong id="generated">—</strong></span>
+          </div>
+        </section>
+        <section class="panel cache">
+          <div class="bar">
+            <h2><svg><use href="#stack"/></svg>KV page map</h2>
+            <div class="tools">
+              <div class="segments">
+                <button id="zoomOut" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+                <button id="zoom" title="Fit all pages">1×</button>
+                <button id="zoomIn" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+              </div>
+              <button id="clearCache" class="icon" title="Clear prefix cache" aria-label="Clear prefix cache" disabled><svg><use href="#clear"/></svg></button>
+            </div>
+          </div>
+          <div class="readouts">
+            <div><div class="legend" title="Includes idle cache entries">Allocated pages</div><strong id="used">—</strong> <span id="capacity"></span></div>
+            <div><div class="legend" title="Cumulative fraction of admitted prompt tokens reused">Prefix reuse</div><strong id="reuse">—</strong> %</div>
+          </div>
+          <div class="plot" id="mapFrame">
+            <div id="mapScroll" tabindex="0" aria-label="Physical pages. Use arrow keys to inspect pages."><svg id="map" role="img" aria-label="Physical KV pages"></svg></div>
+            <div id="mapMessage" class="empty">No page data</div>
+            <div id="mapTip" class="tip" hidden></div>
+          </div>
+          <div id="legend" aria-label="Highlight a page state"></div>
+          <div class="foot">
+            <span id="size">— tokens/page</span>
+            <span>KV pool <strong id="kv">—</strong></span>
+            <span>Evictions <strong id="evictions">—</strong></span>
+          </div>
+        </section>
+      </div>
+      <section class="panel hardware" aria-label="GPU telemetry">
+        <div><span id="memoryLabel">GPU memory</span><strong id="vram">—</strong><div class="meter"><div id="memoryBar"></div></div></div>
+        <div><span>Compute utilization</span><strong id="util">—</strong><div class="meter"><div id="computeBar"></div></div></div>
+        <div><span>Temperature</span><strong id="temp">—</strong></div>
+        <div><span>Power draw</span><strong id="power">—</strong></div>
+      </section>
+      <section class="panel queue">
+        <div class="bar">
+          <h2><svg><use href="#list"/></svg>Requests</h2>
+          <div id="counts"></div>
+          <div id="filters" class="segments" role="group" aria-label="Request status">
+            <button data-filter="all" aria-pressed="true">All</button>
+            <button data-filter="running" aria-pressed="false">In flight</button>
+            <button data-filter="closed" aria-pressed="false">Finished</button>
+          </div>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Request</th><th>Tenant</th><th>State</th><th>Prompt</th><th>Reused</th><th>Output</th><th title="Time to first token">TTFT</th><th>Duration</th><th aria-label="Actions"></th></tr></thead>
+            <tbody id="requests"></tbody>
+          </table>
+        </div>
+        <div id="noRequests" class="empty">Waiting for requests</div>
+      </section>
+    </div>
+
+    <section id="decisions" hidden>
+      <div class="panels">
+        <section class="panel inspection">
+          <div class="bar"><h2><svg><use href="#tune"/></svg>Last scheduling decision</h2><span id="reason"></span></div>
+          <div id="decisionKey"></div>
+          <p id="why"></p>
+          <dl class="facts">
+            <div><dt>Page pressure</dt><dd id="pressure"></dd></div>
+            <div><dt>Additional pages</dt><dd id="extra"></dd></div>
+            <div><dt>Reusable tokens</dt><dd id="decisionReuse"></dd></div>
+            <div><dt>Adaptive score</dt><dd id="score"></dd></div>
+          </dl>
+          <div id="pressureTrack"><div></div></div>
+          <p>Pressure measures the fraction of physical pages held by requests at the time of the decision. Idle cached pages can be reclaimed.</p>
+        </section>
+        <section class="panel inspection">
+          <div class="bar"><h2><svg><use href="#list"/></svg>Admissions by reason</h2><span id="admitted"></span></div>
+          <div id="reasons"></div>
+          <div class="foot">
+            <span>Head bypasses <strong id="bypasses"></strong></span>
+            <span>Queued <strong id="waiting"></strong></span>
+            <span>Rejected <strong id="rejected"></strong></span>
+          </div>
+        </section>
+      </div>
+      <section class="panel inspection estimates">
+        <h2><svg><use href="#scope"/></svg>Scheduler estimates</h2>
+        <dl class="facts">
+          <div><dt>Prefill per token</dt><dd id="prefillCost"></dd></div>
+          <div><dt>Decode step</dt><dd id="decodeCost"></dd></div>
+          <div><dt>Cost per extra page</dt><dd id="pageCost"></dd></div>
+        </dl>
+        <p>Adaptive scheduling starts with default estimates and updates them as work finishes. It weighs queue time against predicted prefill, page pressure and the tenant’s active requests.</p>
+      </section>
+      <section class="panel inspection estimates" id="runtimePanel" hidden>
+        <div class="bar">
+          <h2><svg><use href="#tune"/></svg>Execution settings</h2>
+          <span id="tuningStatus"></span>
+        </div>
+        <div class="runtime-actions">
+          <label>Prompt packing
+            <select id="packing"><option value="off">Serial</option><option value="on">Pack disjoint prompts</option></select>
+          </label>
+          <label>Draft lookup
+            <select id="lookahead"><option value="0">Off</option></select>
+          </label>
+            <label>KV reservation
+              <select id="reservation"><option value="full">Full output limit</option><option value="elastic">Grow as needed</option><option value="adaptive">Estimate by tenant</option></select>
+            </label>
+          <button id="tuneRuntime" class="primary">Apply settings</button>
+        </div>
+        <p>Packed prompts can share one GPU pass. Draft lookup checks repeated phrases with the model during single-request greedy decoding. Changing packing clears idle prefixes in both tiers.</p>
+        <dl class="facts">
+          <div><dt>Output head</dt><dd id="outputHead"></dd></div>
+          <div><dt>Prompt arithmetic</dt><dd id="precision"></dd></div>
+          <div><dt>Graph replays</dt><dd id="graphReplays"></dd></div>
+          <div><dt>Packed prompts</dt><dd id="packedPrompts"></dd></div>
+          <div><dt>Accepted draft tokens</dt><dd id="verifiedDrafts"></dd></div>
+          <div><dt>Precision retries</dt><dd id="retryCount"></dd></div>
+            <div><dt>Prompt attention</dt><dd id="attentionMode"></dd></div>
+            <div><dt>Tiled layer calls</dt><dd id="tiledLayers"></dd></div>
+            <div><dt>Vocabulary source</dt><dd id="vocabSource"></dd></div>
+        </dl>
+      </section>
+      <section class="panel inspection estimates" id="tierPanel" hidden>
+        <div class="bar">
+          <h2><svg><use href="#gpu"/></svg>Memory tiers</h2>
+          <span id="archiveMode"></span>
+        </div>
+        <dl class="facts">
+          <div><dt>GPU weight payload</dt><dd id="gpuPayload"></dd></div>
+          <div><dt>Pinned output weights</dt><dd id="pinnedHead"></dd></div>
+          <div><dt>Peak pages saved by sharing</dt><dd id="peakSharing"></dd></div>
+          <div><dt>Host pages occupied</dt><dd id="archivePages"></dd></div>
+          <div><dt>Tokens restored</dt><dd id="restoredTokens"></dd></div>
+          <div><dt>Host transfer time</dt><dd id="transferTime"></dd></div>
+        </dl>
+        <p id="tierHelp"></p>
+      </section>
+        <section class="panel inspection estimates" id="reservationPanel" hidden>
+          <div class="bar">
+            <h2><svg><use href="#tune"/></svg>KV reservations</h2>
+            <span id="reservationMode"></span>
+          </div>
+          <dl class="facts">
+            <div><dt>Peak active requests</dt><dd id="reserveActive"></dd></div>
+            <div><dt>Peak deferred pages</dt><dd id="reserveDeferred"></dd></div>
+            <div><dt>Pages added during decode</dt><dd id="reserveAdded"></dd></div>
+            <div><dt>Minimum spare pages now</dt><dd id="reserveSpare"></dd></div>
+            <div><dt>Admissions held for capacity</dt><dd id="reserveHeld"></dd></div>
+            <div><dt>Decode turns deferred</dt><dd id="reserveWait"></dd></div>
+          </dl>
+          <p id="reservationHelp"></p>
+        </section>
+    </section>
+
+    <section id="lab" hidden>
+      <div class="panels">
+        <form class="panel editor" id="chat">
+          <div class="bar"><h2><svg><use href="#terminal"/></svg>Prompt</h2><span>Temperature 0</span></div>
+          <textarea id="prompt" aria-label="Prompt" required rows="10" placeholder="Ask the model a question…"></textarea>
+          <div class="bar">
+            <label>Max tokens <input type="number" id="maxTokens" required min="1" value="128"></label>
+            <button id="generate" class="primary" disabled><svg><use href="#play"/></svg>Generate</button>
+            <button id="stop" type="button" hidden>Stop</button>
+          </div>
+        </form>
+        <section class="panel editor">
+          <div class="bar"><h2><svg><use href="#scope"/></svg>Output</h2><button id="copy" class="icon" title="Copy response" aria-label="Copy response" disabled><svg><use href="#copyIcon"/></svg></button></div>
+          <pre id="response"></pre>
+          <div class="bar" id="chatStatus" role="status">Ready to stream</div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="workload" aria-labelledby="workTitle">
+    <form id="job">
+      <div class="bar"><h2 id="workTitle">Run workload</h2><button class="icon dismiss" type="button" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+      <p>Send a batch of prompts to the current model. Watch the page map to see how much of the cache they share.</p>
+      <label>Prompt pattern<select id="pattern"><option value="shared">Shared prefix</option><option value="mixed">Mixed</option><option value="distinct">Distinct prompts</option></select></label>
+      <label>Requests<input type="number" id="count" required min="1" max="16" value="8"></label>
+      <label>Max tokens per request<input type="number" id="limit" required min="1" max="128" value="64"></label>
+      <div class="actions"><button class="dismiss" type="button">Cancel</button><button class="primary" id="run"><svg><use href="#play"/></svg>Run workload</button></div>
+    </form>
+  </dialog>
+  <dialog id="confirm" aria-labelledby="confirmTitle">
+    <form method="dialog">
+      <h2 id="confirmTitle"></h2><p id="confirmText"></p>
+      <div class="actions"><button value="dismiss" autofocus>Go back</button><button class="primary" id="confirmAction" value="confirm"></button></div>
+    </form>
+  </dialog>
+  <div role="status" id="notice" hidden></div>
+</body>
+</html>

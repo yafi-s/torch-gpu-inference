@@ -1,0 +1,2319 @@
+{
+  "model": "Qwen2.5-7B-Instruct-AWQ",
+  "kv": "int8",
+  "head": "refine",
+  "age_ms": 750.0,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "start": "2026-12-27T15:06:55.192044+00:00",
+  "pages": 68,
+  "count": 16,
+  "page_size": 16,
+  "batch": 8,
+  "traces": [
+    {
+      "scenario": "shared",
+      "seed": 5,
+      "hash": "2b511e64549027c8ab596c377c23c5b7d6d368bf7fea3ec8955037c7e0a6ef8e"
+    },
+    {
+      "scenario": "distinct",
+      "seed": 5,
+      "hash": "a0ea6fb22c9d45adfba3d9af9506081d38adc96fe52513853d46ace7188a87e6"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 5,
+      "hash": "862040be8d67c7878a7b91b49cdc88ba005c229d540b7a748be9a543f50ced97"
+    }
+  ],
+  "results": [
+    {
+      "seconds": 1.6564443000243045,
+      "steps": 113,
+      "peak_busy_pages": 49,
+      "peak_logical_pages": 154,
+      "max_saved_pages": 105,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 1.3852000120095909,
+          "ttft_ms": 132.0574000128545,
+          "elapsed_ms": 912.3328999849036,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 133.00879998132586,
+          "ttft_ms": 189.77579998318106,
+          "elapsed_ms": 1133.3894000272267,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 190.59030001517385,
+          "ttft_ms": 219.6628000237979,
+          "elapsed_ms": 688.2904000231065,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 220.41140001965687,
+          "ttft_ms": 248.2995000318624,
+          "elapsed_ms": 486.96300003211945,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "14c710f5ca776d7318c47a2d5a6c5dcd2edef912c0d2c4d7faa48b7dc208d073",
+          "wait_ms": 248.99709998862818,
+          "ttft_ms": 277.0517999888398,
+          "elapsed_ms": 1186.5021000267006,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 277.6949999970384,
+          "ttft_ms": 306.2431000289507,
+          "elapsed_ms": 773.330399999395,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 306.81739997817203,
+          "ttft_ms": 337.2850000159815,
+          "elapsed_ms": 1208.2069999887608,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 338.166999979876,
+          "ttft_ms": 367.47370002558455,
+          "elapsed_ms": 550.5641999770887,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 487.4546999926679,
+          "ttft_ms": 517.4714000313543,
+          "elapsed_ms": 699.5518999756314,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 551.0626999894157,
+          "ttft_ms": 579.9174000276253,
+          "elapsed_ms": 1218.8418000005186,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 688.718700024765,
+          "ttft_ms": 733.2948999828659,
+          "elapsed_ms": 951.8774999887682,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 733.676599978935,
+          "ttft_ms": 762.6609000144526,
+          "elapsed_ms": 1175.7392000290565,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "559364714ee669d7f324bc49465d74675f654ad6308cfb754738aa5f985db51f",
+          "wait_ms": 773.6800999846309,
+          "ttft_ms": 803.5737000172958,
+          "elapsed_ms": 1537.8254000097513,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "28525bab1af46bab5906ff131b5468ae823b54a8634a243f73285bac40cef31e",
+          "wait_ms": 912.6430000178516,
+          "ttft_ms": 941.2069999962114,
+          "elapsed_ms": 1486.8815999943763,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 952.1040000254288,
+          "ttft_ms": 981.391099980101,
+          "elapsed_ms": 1332.9481999971904,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "31f8e729db1e815a67da336297792094c5d972d9084c71b19d5d8f13902c8b0c",
+          "wait_ms": 1133.5891999769956,
+          "ttft_ms": 1165.0269000092521,
+          "elapsed_ms": 1656.4259000006132,
+          "reused": 240
+        }
+      ],
+      "admissions": {
+        "prefix": 16
+      },
+      "scenario": "shared",
+      "seed": 5,
+      "policy": "prefix",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 3600,
+      "prompt": 4096,
+      "output_tps": 386.36976805716284,
+      "completions_s": 9.659244201429072,
+      "ttft_p50": 442.4725500284694,
+      "ttft_p95": 1027.3000499873888,
+      "ttft_worst": 1165.0269000092521,
+      "max_admit_ms": 1133.5891999769956,
+      "ttft_by_tenant": {
+        "a": 535.1495250106382
+      }
+    },
+    {
+      "seconds": 1.5814221000182442,
+      "steps": 113,
+      "peak_busy_pages": 49,
+      "peak_logical_pages": 154,
+      "max_saved_pages": 105,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 0.6776000373065472,
+          "ttft_ms": 98.49370003212243,
+          "elapsed_ms": 836.2213000073098,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 98.7572000012733,
+          "ttft_ms": 127.17520003207028,
+          "elapsed_ms": 1069.3186999997124,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 127.3644000175409,
+          "ttft_ms": 156.27100004348904,
+          "elapsed_ms": 620.4389000195079,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 156.49870003107935,
+          "ttft_ms": 187.63490003766492,
+          "elapsed_ms": 421.6923000058159,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "14c710f5ca776d7318c47a2d5a6c5dcd2edef912c0d2c4d7faa48b7dc208d073",
+          "wait_ms": 187.8302000113763,
+          "ttft_ms": 216.64480003528297,
+          "elapsed_ms": 1120.5812999978662,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 216.86070004943758,
+          "ttft_ms": 245.77010003849864,
+          "elapsed_ms": 698.6923000076786,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 245.97490002634004,
+          "ttft_ms": 274.91050004027784,
+          "elapsed_ms": 1142.175400047563,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 275.11270000832155,
+          "ttft_ms": 303.45970002235845,
+          "elapsed_ms": 483.86080004274845,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 421.8731000437401,
+          "ttft_ms": 451.4576000510715,
+          "elapsed_ms": 631.1992999981157,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 484.07160001806915,
+          "ttft_ms": 512.7476000343449,
+          "elapsed_ms": 1152.8119000140578,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 620.6218000152148,
+          "ttft_ms": 655.8687000069767,
+          "elapsed_ms": 876.1170000070706,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 656.0740999993868,
+          "ttft_ms": 687.6373999984935,
+          "elapsed_ms": 1109.974900027737,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "559364714ee669d7f324bc49465d74675f654ad6308cfb754738aa5f985db51f",
+          "wait_ms": 698.8827000022866,
+          "ttft_ms": 727.6626000530086,
+          "elapsed_ms": 1462.3456000117585,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "28525bab1af46bab5906ff131b5468ae823b54a8634a243f73285bac40cef31e",
+          "wait_ms": 836.4174000453204,
+          "ttft_ms": 865.0795000139624,
+          "elapsed_ms": 1411.7815000354312,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 876.2828000471927,
+          "ttft_ms": 919.2064000526443,
+          "elapsed_ms": 1266.3252000347711,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "31f8e729db1e815a67da336297792094c5d972d9084c71b19d5d8f13902c8b0c",
+          "wait_ms": 1069.4918000372127,
+          "ttft_ms": 1098.8835000316612,
+          "elapsed_ms": 1581.404600001406,
+          "reused": 240
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "shared",
+      "seed": 5,
+      "policy": "fifo",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 3600,
+      "prompt": 4096,
+      "output_tps": 404.69903638795523,
+      "completions_s": 10.11747590969888,
+      "ttft_p50": 377.45865003671497,
+      "ttft_p95": 964.1256750473985,
+      "ttft_worst": 1098.8835000316612,
+      "max_admit_ms": 1069.4918000372127,
+      "ttft_by_tenant": {
+        "a": 470.5564500327455
+      }
+    },
+    {
+      "seconds": 1.572403399972245,
+      "steps": 113,
+      "peak_busy_pages": 47,
+      "peak_logical_pages": 152,
+      "max_saved_pages": 105,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 1.2596999877132475,
+          "ttft_ms": 98.51959999650717,
+          "elapsed_ms": 852.1645999862812,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 273.909299983643,
+          "ttft_ms": 302.22050001611933,
+          "elapsed_ms": 1140.2488999883644,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 216.33289998862892,
+          "ttft_ms": 244.7581000160426,
+          "elapsed_ms": 694.9785000178963,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 99.41590001108125,
+          "ttft_ms": 128.13049997203052,
+          "elapsed_ms": 398.84899999015033,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "14c710f5ca776d7318c47a2d5a6c5dcd2edef912c0d2c4d7faa48b7dc208d073",
+          "wait_ms": 726.0972000076436,
+          "ttft_ms": 755.4042999981903,
+          "elapsed_ms": 1461.5893000154756,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 245.34099997254089,
+          "ttft_ms": 273.70369998971,
+          "elapsed_ms": 706.3850999693386,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 852.3381999693811,
+          "ttft_ms": 885.1235000183806,
+          "elapsed_ms": 1562.4921999988146,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 128.940699971281,
+          "ttft_ms": 157.24620001856238,
+          "elapsed_ms": 409.9547999794595,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 157.98519999952987,
+          "ttft_ms": 186.20920000830665,
+          "elapsed_ms": 443.75630002468824,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 463.08949997182935,
+          "ttft_ms": 492.8383000078611,
+          "elapsed_ms": 1097.2750000073574,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 186.9114000000991,
+          "ttft_ms": 215.50819999538362,
+          "elapsed_ms": 473.97460002684966,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 399.3664999725297,
+          "ttft_ms": 432.56799998926,
+          "elapsed_ms": 863.3845999720506,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "559364714ee669d7f324bc49465d74675f654ad6308cfb754738aa5f985db51f",
+          "wait_ms": 885.2916000178084,
+          "ttft_ms": 914.6645999862812,
+          "elapsed_ms": 1572.3668999853544,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "28525bab1af46bab5906ff131b5468ae823b54a8634a243f73285bac40cef31e",
+          "wait_ms": 493.21950000012293,
+          "ttft_ms": 522.0337000209838,
+          "elapsed_ms": 1107.8801000257954,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 433.1081999698654,
+          "ttft_ms": 462.62030000798404,
+          "elapsed_ms": 896.2943999795243,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "31f8e729db1e815a67da336297792094c5d972d9084c71b19d5d8f13902c8b0c",
+          "wait_ms": 695.3092999756336,
+          "ttft_ms": 725.6660999846645,
+          "elapsed_ms": 1285.5403000139631,
+          "reused": 240
+        }
+      ],
+      "admissions": {
+        "latency": 7,
+        "age": 3,
+        "pressure": 6
+      },
+      "scenario": "shared",
+      "seed": 5,
+      "policy": "adaptive",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 3600,
+      "prompt": 4096,
+      "output_tps": 407.02023412776697,
+      "completions_s": 10.175505853194174,
+      "ttft_p50": 367.39425000268966,
+      "ttft_p95": 892.5087750103557,
+      "ttft_worst": 914.6645999862812,
+      "max_admit_ms": 885.2916000178084,
+      "ttft_by_tenant": {
+        "a": 424.82592500164174
+      }
+    },
+    {
+      "seconds": 4.078287000011187,
+      "steps": 241,
+      "peak_busy_pages": 58,
+      "peak_logical_pages": 58,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 0.6853000377304852,
+          "ttft_ms": 98.95180002786219,
+          "elapsed_ms": 888.4094000095502,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 99.20200001215562,
+          "ttft_ms": 209.14420002372935,
+          "elapsed_ms": 1264.8192000342533,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 209.3800000147894,
+          "ttft_ms": 319.56260005244985,
+          "elapsed_ms": 643.8072000164539,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 644.0034999977797,
+          "ttft_ms": 752.4488000199199,
+          "elapsed_ms": 1008.3148000412621,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "14c710f5ca776d7318c47a2d5a6c5dcd2edef912c0d2c4d7faa48b7dc208d073",
+          "wait_ms": 888.5645000264049,
+          "ttft_ms": 997.3620000528172,
+          "elapsed_ms": 2051.9682000158355,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 1008.4848999977112,
+          "ttft_ms": 1117.624300008174,
+          "elapsed_ms": 1540.7566000358202,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 1264.9697000160813,
+          "ttft_ms": 1373.1338000507094,
+          "elapsed_ms": 2429.4234000262804,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1540.9145000157878,
+          "ttft_ms": 1649.2101000039838,
+          "elapsed_ms": 1806.2882000231184,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1806.4603000530042,
+          "ttft_ms": 1914.6119000506587,
+          "elapsed_ms": 2171.6452999971807,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 2052.1611000294797,
+          "ttft_ms": 2161.02050000336,
+          "elapsed_ms": 2951.8185000051744,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 2171.813100052532,
+          "ttft_ms": 2281.4271000097506,
+          "elapsed_ms": 2439.6918000420555,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 2429.643200011924,
+          "ttft_ms": 2538.408700027503,
+          "elapsed_ms": 2962.390900007449,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "364419980670dee1c34e53bc509b86fcfec6c92f14d0cbe295bf5ed69b3196e6",
+          "wait_ms": 2538.6609000270255,
+          "ttft_ms": 2649.3101000087336,
+          "elapsed_ms": 3508.759100048337,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "28525bab1af46bab5906ff131b5468ae823b54a8634a243f73285bac40cef31e",
+          "wait_ms": 2951.9714000052772,
+          "ttft_ms": 3060.7174000469968,
+          "elapsed_ms": 3749.8569000163116,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 3060.9300000360236,
+          "ttft_ms": 3171.68790003052,
+          "elapsed_ms": 3498.6358000314794,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "31f8e729db1e815a67da336297792094c5d972d9084c71b19d5d8f13902c8b0c",
+          "wait_ms": 3498.784600000363,
+          "ttft_ms": 3607.8502000309527,
+          "elapsed_ms": 4078.252600040287,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "shared",
+      "seed": 5,
+      "policy": "no-share",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 156.92863204532796,
+      "completions_s": 3.9232158011331992,
+      "ttft_p50": 1781.9110000273213,
+      "ttft_p95": 3280.728475030628,
+      "ttft_worst": 3607.8502000309527,
+      "max_admit_ms": 3498.784600000363,
+      "ttft_by_tenant": {
+        "a": 1743.9044625280076
+      }
+    },
+    {
+      "seconds": 4.1426042999955826,
+      "steps": 241,
+      "peak_busy_pages": 58,
+      "peak_logical_pages": 58,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "ef032658b11f70ad9ff077e9181bb1c40666f4f573b243808fa7a69726d0c4e0",
+          "wait_ms": 0.6128999521024525,
+          "ttft_ms": 98.52739999769256,
+          "elapsed_ms": 909.8414999898523,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "e48b2e2b4df2f97918dcf75c99535df24656eabf83f2ccc21427789af1b0a9c9",
+          "wait_ms": 98.98589999647811,
+          "ttft_ms": 212.44929998647422,
+          "elapsed_ms": 1296.3191999588162,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 212.72759995190427,
+          "ttft_ms": 322.9082999750972,
+          "elapsed_ms": 663.0192999728024,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "c5aa75f6415d20f7c633cf2f97292a16ff856d6ecc4607b3dd81f75a651d6450",
+          "wait_ms": 663.2657999871299,
+          "ttft_ms": 772.1326999599114,
+          "elapsed_ms": 1029.8054000013508,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "1075fd03d031f8d698439a89a9e1c6f561a2eaa5a49a9379abbaea5dec8c98e9",
+          "wait_ms": 910.0052999565378,
+          "ttft_ms": 1018.7916999566369,
+          "elapsed_ms": 2095.007599971723,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "78b6a7e4d420c07efebf30d69dab28ad8033fe2515156c91c8d6bc2868b67924",
+          "wait_ms": 1029.990299954079,
+          "ttft_ms": 1140.0651999865659,
+          "elapsed_ms": 1581.6272999509238,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "f86587a8d7db051fe1d76f5d0841c2f540d1ad1d3d1ff015850b0882c03d4dfa",
+          "wait_ms": 1296.4823999791406,
+          "ttft_ms": 1404.7926999628544,
+          "elapsed_ms": 2472.3917999654077,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "91bcb2656870de17c087964ddbaf63d6b4696aa16f34b75be387d9211b628e8c",
+          "wait_ms": 1581.7990999785252,
+          "ttft_ms": 1690.5152999679558,
+          "elapsed_ms": 1849.1559999529272,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1849.3111999705434,
+          "ttft_ms": 1957.6357000041753,
+          "elapsed_ms": 2213.617199973669,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "6f6bdaea2a776f332e6f2ef121a2370a0aa529634aceb0cefda86c27822dd15f",
+          "wait_ms": 2095.1899999636225,
+          "ttft_ms": 2203.0507999588735,
+          "elapsed_ms": 3005.3469999693334,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "7e7bebbb9c7a9700d447c050e18f89941855028dd1d380f5ee8fbbb22beb729a",
+          "wait_ms": 2213.7779999757186,
+          "ttft_ms": 2323.627099976875,
+          "elapsed_ms": 2482.747300004121,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 2472.6183000020683,
+          "ttft_ms": 2581.47569996072,
+          "elapsed_ms": 3015.467799967155,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "664a2fabbb900239b0da90c342eb20ac0919eaa03969c373a59364de58132fbd",
+          "wait_ms": 2581.748399999924,
+          "ttft_ms": 2692.3061999841593,
+          "elapsed_ms": 3570.4172999830917,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "4e786d6f7ffacfd387ec9a7dc4ceccbd7b2a4a61cb7b55deef85db7fc612c758",
+          "wait_ms": 3005.497199948877,
+          "ttft_ms": 3113.983699993696,
+          "elapsed_ms": 3812.9967999993823,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "06c286ad726a55fd663b42431334958e32748f63390734396458d2294a2594fd",
+          "wait_ms": 3114.223899960052,
+          "ttft_ms": 3225.791799952276,
+          "elapsed_ms": 3560.1823999895714,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "f58d57301b8eae483e94984b148071a5df464f3c8aba68339a01fa2f49640649",
+          "wait_ms": 3560.3430999908596,
+          "ttft_ms": 3668.8329000025988,
+          "elapsed_ms": 4142.588099988643,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "distinct",
+      "seed": 5,
+      "policy": "fifo",
+      "warm": false,
+      "pages": 68,
+      "evictions": 198,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 154.4921874388733,
+      "completions_s": 3.862304685971832,
+      "ttft_p50": 1824.0754999860656,
+      "ttft_p95": 3336.5520749648567,
+      "ttft_worst": 3668.8329000025988,
+      "max_admit_ms": 3560.3430999908596,
+      "ttft_by_tenant": {
+        "a": 1776.6804062266601
+      }
+    },
+    {
+      "seconds": 4.081395699991845,
+      "steps": 241,
+      "peak_busy_pages": 58,
+      "peak_logical_pages": 58,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "ef032658b11f70ad9ff077e9181bb1c40666f4f573b243808fa7a69726d0c4e0",
+          "wait_ms": 0.5584000027738512,
+          "ttft_ms": 98.2623000163585,
+          "elapsed_ms": 890.5466999858618,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "e48b2e2b4df2f97918dcf75c99535df24656eabf83f2ccc21427789af1b0a9c9",
+          "wait_ms": 98.49519998533651,
+          "ttft_ms": 209.06190003734082,
+          "elapsed_ms": 1270.126799994614,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 209.30149999912828,
+          "ttft_ms": 319.7001999942586,
+          "elapsed_ms": 644.7646000306122,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "c5aa75f6415d20f7c633cf2f97292a16ff856d6ecc4607b3dd81f75a651d6450",
+          "wait_ms": 644.9167000246234,
+          "ttft_ms": 754.0476000285707,
+          "elapsed_ms": 1010.6157000409439,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "1075fd03d031f8d698439a89a9e1c6f561a2eaa5a49a9379abbaea5dec8c98e9",
+          "wait_ms": 890.7124000252225,
+          "ttft_ms": 999.6577000129037,
+          "elapsed_ms": 2059.211799991317,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "78b6a7e4d420c07efebf30d69dab28ad8033fe2515156c91c8d6bc2868b67924",
+          "wait_ms": 1010.8209000318311,
+          "ttft_ms": 1120.806300023105,
+          "elapsed_ms": 1547.7061999845318,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "f86587a8d7db051fe1d76f5d0841c2f540d1ad1d3d1ff015850b0882c03d4dfa",
+          "wait_ms": 1270.2939999871887,
+          "ttft_ms": 1378.755000012461,
+          "elapsed_ms": 2436.1272000242025,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "91bcb2656870de17c087964ddbaf63d6b4696aa16f34b75be387d9211b628e8c",
+          "wait_ms": 1547.8508000378497,
+          "ttft_ms": 1656.5700999926776,
+          "elapsed_ms": 1814.213200006634,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1814.359100011643,
+          "ttft_ms": 1922.851300041657,
+          "elapsed_ms": 2178.454600041732,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "6f6bdaea2a776f332e6f2ef121a2370a0aa529634aceb0cefda86c27822dd15f",
+          "wait_ms": 2059.356799989473,
+          "ttft_ms": 2167.9142999928445,
+          "elapsed_ms": 2959.4871000153944,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "7e7bebbb9c7a9700d447c050e18f89941855028dd1d380f5ee8fbbb22beb729a",
+          "wait_ms": 2178.5988000337966,
+          "ttft_ms": 2288.7709999922663,
+          "elapsed_ms": 2446.2915000040084,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 2436.289500037674,
+          "ttft_ms": 2545.1618999941275,
+          "elapsed_ms": 2970.0092999846675,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "664a2fabbb900239b0da90c342eb20ac0919eaa03969c373a59364de58132fbd",
+          "wait_ms": 2545.4050000407733,
+          "ttft_ms": 2656.0940000345,
+          "elapsed_ms": 3513.260200037621,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "4e786d6f7ffacfd387ec9a7dc4ceccbd7b2a4a61cb7b55deef85db7fc612c758",
+          "wait_ms": 2959.6278000390157,
+          "ttft_ms": 3068.6833999934606,
+          "elapsed_ms": 3754.1024000383914,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "06c286ad726a55fd663b42431334958e32748f63390734396458d2294a2594fd",
+          "wait_ms": 3068.895500036888,
+          "ttft_ms": 3179.1078000096604,
+          "elapsed_ms": 3503.150900010951,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "f58d57301b8eae483e94984b148071a5df464f3c8aba68339a01fa2f49640649",
+          "wait_ms": 3503.291800036095,
+          "ttft_ms": 3611.5137999877334,
+          "elapsed_ms": 4081.3785000354983,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "distinct",
+      "seed": 5,
+      "policy": "no-share",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 156.80910331759276,
+      "completions_s": 3.920227582939819,
+      "ttft_p50": 1789.7107000171673,
+      "ttft_p95": 3287.2093000041787,
+      "ttft_worst": 3611.5137999877334,
+      "max_admit_ms": 3503.291800036095,
+      "ttft_by_tenant": {
+        "a": 1748.5599125102453
+      }
+    },
+    {
+      "seconds": 4.459504300029948,
+      "steps": 257,
+      "peak_busy_pages": 59,
+      "peak_logical_pages": 59,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "ef032658b11f70ad9ff077e9181bb1c40666f4f573b243808fa7a69726d0c4e0",
+          "wait_ms": 1.2354999780654907,
+          "ttft_ms": 99.38209998654202,
+          "elapsed_ms": 1266.1166000179946,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "e48b2e2b4df2f97918dcf75c99535df24656eabf83f2ccc21427789af1b0a9c9",
+          "wait_ms": 924.4822000036947,
+          "ttft_ms": 1083.8203000021167,
+          "elapsed_ms": 2087.3925000196323,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 1084.0069000259973,
+          "ttft_ms": 1234.8518000217155,
+          "elapsed_ms": 1667.9366999887861,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "c5aa75f6415d20f7c633cf2f97292a16ff856d6ecc4607b3dd81f75a651d6450",
+          "wait_ms": 100.32339999452233,
+          "ttft_ms": 224.47970003122464,
+          "elapsed_ms": 507.10719998460263,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "1eddefa691320858394888020bf51cf0e2244827f975c04f7c5e228d436df317",
+          "wait_ms": 1266.2701000226662,
+          "ttft_ms": 1416.6658000322059,
+          "elapsed_ms": 2391.170900024008,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "4cc2689b1173fb90bdba97191cfce8eaa94e3489877d3a7d36126bd83f2a5b15",
+          "wait_ms": 1668.092500010971,
+          "ttft_ms": 1827.6799999875948,
+          "elapsed_ms": 2269.16899997741,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "0e093aa73a998008869d1961ed57c70db763f08b4af00d71b8df8de98ffbb838",
+          "wait_ms": 2087.547499977518,
+          "ttft_ms": 2237.196200003382,
+          "elapsed_ms": 3351.5233999933116,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "91bcb2656870de17c087964ddbaf63d6b4696aa16f34b75be387d9211b628e8c",
+          "wait_ms": 225.29760003089905,
+          "ttft_ms": 375.28169999131933,
+          "elapsed_ms": 592.0765000046231,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 507.7974000014365,
+          "ttft_ms": 657.8035000129603,
+          "elapsed_ms": 924.317000026349,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "ef032658b11f70ad9ff077e9181bb1c40666f4f573b243808fa7a69726d0c4e0",
+          "wait_ms": 2269.351300026756,
+          "ttft_ms": 2419.641299988143,
+          "elapsed_ms": 3137.9790999926627,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "7e7bebbb9c7a9700d447c050e18f89941855028dd1d380f5ee8fbbb22beb729a",
+          "wait_ms": 658.5583999985829,
+          "ttft_ms": 809.7449999768287,
+          "elapsed_ms": 1055.8852999820374,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 2419.817999994848,
+          "ttft_ms": 2580.51489997888,
+          "elapsed_ms": 2904.3099000118673,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "72f7cf3f29dd70a6e2dc0bbf63d8d9a7e927a518fe319e810a59ed42fe88bf3e",
+          "wait_ms": 2904.463900020346,
+          "ttft_ms": 3053.66779997712,
+          "elapsed_ms": 4061.1818000325,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "4e786d6f7ffacfd387ec9a7dc4ceccbd7b2a4a61cb7b55deef85db7fc612c758",
+          "wait_ms": 3138.1655000150204,
+          "ttft_ms": 3290.5248000170104,
+          "elapsed_ms": 4019.924500025809,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "ba82d78bc8ee04224aab22a6b5006f7c87624227c71323550d7166cc2f2a3a50",
+          "wait_ms": 3351.684399996884,
+          "ttft_ms": 3502.20609997632,
+          "elapsed_ms": 3827.7454000199214,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "9a7b56288ae81b4c670af0d05db3c58b84e640f4c6cdc3fa2cd48d18cd5a5a9b",
+          "wait_ms": 3827.905100013595,
+          "ttft_ms": 3988.5580000118352,
+          "elapsed_ms": 4459.488800028339,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "latency": 2,
+        "pressure": 3,
+        "age": 11
+      },
+      "scenario": "distinct",
+      "seed": 5,
+      "policy": "adaptive",
+      "warm": false,
+      "pages": 68,
+      "evictions": 198,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 143.51370846210463,
+      "completions_s": 3.5878427115526157,
+      "ttft_p50": 1622.1729000099003,
+      "ttft_p95": 3623.7940749851987,
+      "ttft_worst": 3988.5580000118352,
+      "max_admit_ms": 3827.905100013595,
+      "ttft_by_tenant": {
+        "a": 1800.1261874996999
+      }
+    },
+    {
+      "seconds": 4.131972200004384,
+      "steps": 241,
+      "peak_busy_pages": 58,
+      "peak_logical_pages": 58,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "ef032658b11f70ad9ff077e9181bb1c40666f4f573b243808fa7a69726d0c4e0",
+          "wait_ms": 1.2804000289179385,
+          "ttft_ms": 100.02120002172887,
+          "elapsed_ms": 916.075200017076,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "e48b2e2b4df2f97918dcf75c99535df24656eabf83f2ccc21427789af1b0a9c9",
+          "wait_ms": 100.93180002877489,
+          "ttft_ms": 211.04100003140047,
+          "elapsed_ms": 1297.859599988442,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 211.83590003056452,
+          "ttft_ms": 322.46250001480803,
+          "elapsed_ms": 662.9345000255853,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "c5aa75f6415d20f7c633cf2f97292a16ff856d6ecc4607b3dd81f75a651d6450",
+          "wait_ms": 663.6446000193246,
+          "ttft_ms": 772.4811999942176,
+          "elapsed_ms": 1036.1133000114933,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "1075fd03d031f8d698439a89a9e1c6f561a2eaa5a49a9379abbaea5dec8c98e9",
+          "wait_ms": 916.7143999948166,
+          "ttft_ms": 1025.1485999906436,
+          "elapsed_ms": 2099.528899998404,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "78b6a7e4d420c07efebf30d69dab28ad8033fe2515156c91c8d6bc2868b67924",
+          "wait_ms": 1036.7313000024296,
+          "ttft_ms": 1146.5085000381805,
+          "elapsed_ms": 1579.315199982375,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "f86587a8d7db051fe1d76f5d0841c2f540d1ad1d3d1ff015850b0882c03d4dfa",
+          "wait_ms": 1298.4249999863096,
+          "ttft_ms": 1406.4241999876685,
+          "elapsed_ms": 2479.3665999895893,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "91bcb2656870de17c087964ddbaf63d6b4696aa16f34b75be387d9211b628e8c",
+          "wait_ms": 1579.8321000183932,
+          "ttft_ms": 1687.7333000302315,
+          "elapsed_ms": 1849.5861000264995,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1850.0620999839157,
+          "ttft_ms": 1959.202500001993,
+          "elapsed_ms": 2220.1213000225835,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "6f6bdaea2a776f332e6f2ef121a2370a0aa529634aceb0cefda86c27822dd15f",
+          "wait_ms": 2099.973400007002,
+          "ttft_ms": 2209.215199982282,
+          "elapsed_ms": 3008.889499993529,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "7e7bebbb9c7a9700d447c050e18f89941855028dd1d380f5ee8fbbb22beb729a",
+          "wait_ms": 2220.852600003127,
+          "ttft_ms": 2330.354899982922,
+          "elapsed_ms": 2489.6729000029154,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "3a7424800e4ed0f70301c19aea8b7f5a4b5aee129d5f75e475d5547a4cfa58b3",
+          "wait_ms": 2479.7026999876834,
+          "ttft_ms": 2588.4461000096053,
+          "elapsed_ms": 3019.1879000049084,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "664a2fabbb900239b0da90c342eb20ac0919eaa03969c373a59364de58132fbd",
+          "wait_ms": 2588.810099987313,
+          "ttft_ms": 2699.700400000438,
+          "elapsed_ms": 3562.8781000268646,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "4e786d6f7ffacfd387ec9a7dc4ceccbd7b2a4a61cb7b55deef85db7fc612c758",
+          "wait_ms": 3009.1697000316344,
+          "ttft_ms": 3117.9288999992423,
+          "elapsed_ms": 3804.345700016711,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "06c286ad726a55fd663b42431334958e32748f63390734396458d2294a2594fd",
+          "wait_ms": 3118.2104999898,
+          "ttft_ms": 3228.4153000218794,
+          "elapsed_ms": 3552.3070000344887,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "f58d57301b8eae483e94984b148071a5df464f3c8aba68339a01fa2f49640649",
+          "wait_ms": 3552.4533999850973,
+          "ttft_ms": 3661.492899991572,
+          "elapsed_ms": 4131.95640000049,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "prefix": 16
+      },
+      "scenario": "distinct",
+      "seed": 5,
+      "policy": "prefix",
+      "warm": false,
+      "pages": 68,
+      "evictions": 198,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 154.88971585997626,
+      "completions_s": 3.8722428964994062,
+      "ttft_p50": 1823.4679000161123,
+      "ttft_p95": 3336.6847000143025,
+      "ttft_worst": 3661.492899991572,
+      "max_admit_ms": 3552.4533999850973,
+      "ttft_by_tenant": {
+        "a": 1779.1610437561758
+      }
+    },
+    {
+      "seconds": 4.048306600016076,
+      "steps": 228,
+      "peak_busy_pages": 66,
+      "peak_logical_pages": 66,
+      "max_saved_pages": 0,
+      "rows": [
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 0.6024999893270433,
+          "ttft_ms": 99.2718999623321,
+          "elapsed_ms": 968.6120999976993,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 99.70869997050613,
+          "ttft_ms": 210.07069997722283,
+          "elapsed_ms": 1296.5250000124797,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 32,
+          "sha256": "66a246fa7fd4686cac632dfe7a61dad197d3794d252a7f6615da852ab1960d31",
+          "wait_ms": 210.36079997429624,
+          "ttft_ms": 383.11890000477433,
+          "elapsed_ms": 723.7353000091389,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 16,
+          "sha256": "afd0aad89561ba43466c897f64dc59d83db8bf10e54f741b97509ab00dbf6826",
+          "wait_ms": 723.8705999916419,
+          "ttft_ms": 782.86360000493,
+          "elapsed_ms": 1050.2606999943964,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 64,
+          "sha256": "9b667ce0cb947816d6b1e4df9be8040026ba5d7f503a5dc6a53995a1c8d74eac",
+          "wait_ms": 783.0382999964058,
+          "ttft_ms": 844.5013000164181,
+          "elapsed_ms": 2025.8988999994472,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 32,
+          "sha256": "acccf80d7c7ba511741301b2b92a30786b0c135fc2e613f83ca5797e64f76eeb",
+          "wait_ms": 968.7518000137061,
+          "ttft_ms": 1027.8500000131316,
+          "elapsed_ms": 1553.126999991946,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 1050.4170999629423,
+          "ttft_ms": 1159.932899987325,
+          "elapsed_ms": 2283.045199990738,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1296.6758999973536,
+          "ttft_ms": 1405.2208999637514,
+          "elapsed_ms": 1563.4469999931753,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 16,
+          "sha256": "80b42fa400a94e8b02fa8215a3e9b2b63e5fa37b251e1cb5af9b138425dcbea8",
+          "wait_ms": 1563.687999965623,
+          "ttft_ms": 1734.8814000142738,
+          "elapsed_ms": 1905.0231999717653,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 1905.16949997982,
+          "ttft_ms": 2014.8305000038818,
+          "elapsed_ms": 2873.0284000048414,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 2015.0285999989137,
+          "ttft_ms": 2125.867799972184,
+          "elapsed_ms": 2283.052399987355,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 2283.2107999711297,
+          "ttft_ms": 2391.4497999940068,
+          "elapsed_ms": 2883.388699963689,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 64,
+          "sha256": "e193ce75a02765f2facb03305e5f056c3e46cb96c7ba67abfa5139cbade609c3",
+          "wait_ms": 2391.735000011977,
+          "ttft_ms": 2564.632099994924,
+          "elapsed_ms": 3501.6858999733813,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 48,
+          "sha256": "0e54d3b571779de22118fe40935d4a3ddadd040e9f4a698ddb911c8c85ea30a8",
+          "wait_ms": 2873.156099987682,
+          "ttft_ms": 2932.604799978435,
+          "elapsed_ms": 3691.6690999642015,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 2932.8783999662846,
+          "ttft_ms": 3043.6996999778785,
+          "elapsed_ms": 3382.287100015674,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 48,
+          "sha256": "4457d7a0d2b109d77d58fcecdfe3935de9c29e1ac6d40ce4ecbaaa92287e617d",
+          "wait_ms": 3382.5503999833018,
+          "ttft_ms": 3554.8405000008643,
+          "elapsed_ms": 4048.28579997411,
+          "reused": 0
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "mixed",
+      "seed": 5,
+      "policy": "no-share",
+      "warm": false,
+      "pages": 68,
+      "evictions": 0,
+      "reused": 0,
+      "prompt": 4096,
+      "output_tps": 158.09079282618035,
+      "completions_s": 3.9522698206545086,
+      "ttft_p50": 1570.0511499890126,
+      "ttft_p95": 3171.484899983625,
+      "ttft_worst": 3554.8405000008643,
+      "max_admit_ms": 3382.5503999833018,
+      "ttft_by_tenant": {
+        "a": 2059.368225003709,
+        "b": 1396.9549250032287,
+        "c": 1444.130599978962,
+        "d": 1668.4554499806836
+      }
+    },
+    {
+      "seconds": 3.0393545999540947,
+      "steps": 195,
+      "peak_busy_pages": 68,
+      "peak_logical_pages": 104,
+      "max_saved_pages": 37,
+      "rows": [
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 440.78859995352104,
+          "ttft_ms": 650.3646000055596,
+          "elapsed_ms": 1200.060900009703,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 854.266699985601,
+          "ttft_ms": 883.5271999705583,
+          "elapsed_ms": 1928.7195999640971,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 32,
+          "sha256": "66a246fa7fd4686cac632dfe7a61dad197d3794d252a7f6615da852ab1960d31",
+          "wait_ms": 1200.2634999807924,
+          "ttft_ms": 1499.3117999983951,
+          "elapsed_ms": 2046.0455999709666,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 16,
+          "sha256": "afd0aad89561ba43466c897f64dc59d83db8bf10e54f741b97509ab00dbf6826",
+          "wait_ms": 1.2923000031150877,
+          "ttft_ms": 50.062800000887364,
+          "elapsed_ms": 548.1991999549791,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 64,
+          "sha256": "9b667ce0cb947816d6b1e4df9be8040026ba5d7f503a5dc6a53995a1c8d74eac",
+          "wait_ms": 167.75359999155626,
+          "ttft_ms": 196.09639997361228,
+          "elapsed_ms": 1263.478699955158,
+          "reused": 112
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 32,
+          "sha256": "acccf80d7c7ba511741301b2b92a30786b0c135fc2e613f83ca5797e64f76eeb",
+          "wait_ms": 82.30509998975322,
+          "ttft_ms": 166.83399997418746,
+          "elapsed_ms": 865.1483999565244,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "7ff3c3a889db615f49f2dd8d6c6d4483b639517c1d91753a14ef4d47a30b4f56",
+          "wait_ms": 1499.5300999726169,
+          "ttft_ms": 1712.7512999577448,
+          "elapsed_ms": 2475.776200008113,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 196.89809996634722,
+          "ttft_ms": 408.58409996144474,
+          "elapsed_ms": 767.678199976217,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 16,
+          "sha256": "80b42fa400a94e8b02fa8215a3e9b2b63e5fa37b251e1cb5af9b138425dcbea8",
+          "wait_ms": 1713.002200005576,
+          "ttft_ms": 1745.2230000053532,
+          "elapsed_ms": 1907.3241999722086,
+          "reused": 368
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "d6ff69979093c36308b121cc2085eed6347123b7118ec8b2ddd223d81e08cf8d",
+          "wait_ms": 1928.8831999874674,
+          "ttft_ms": 1958.1887999665923,
+          "elapsed_ms": 2526.1847999645397,
+          "reused": 240
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 651.0337999789044,
+          "ttft_ms": 688.5415999568067,
+          "elapsed_ms": 854.1069999919273,
+          "reused": 240
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "ac484e4a13ba694b53dfd6fae5eded8b8e0437a7e9c543b13ff307a768047ad2",
+          "wait_ms": 1958.3720999653451,
+          "ttft_ms": 1992.2661999589764,
+          "elapsed_ms": 2318.2551999925636,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 64,
+          "sha256": "4ba479d319a57d6d2422c91c00ab8c2cf8c5e756ff30e11432fcc2c9b1938cf6",
+          "wait_ms": 2318.4975999756716,
+          "ttft_ms": 2346.6927999979816,
+          "elapsed_ms": 3039.3369999947026,
+          "reused": 368
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 48,
+          "sha256": "0e54d3b571779de22118fe40935d4a3ddadd040e9f4a698ddb911c8c85ea30a8",
+          "wait_ms": 50.95389997586608,
+          "ttft_ms": 81.4375999616459,
+          "elapsed_ms": 1033.225599967409,
+          "reused": 112
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 409.3743999837898,
+          "ttft_ms": 440.60769997304305,
+          "elapsed_ms": 970.1712999958545,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 48,
+          "sha256": "d7d62486c3fbf1f22d11363ba680a4ddb5392a04e5e949509b712ad9b331bc52",
+          "wait_ms": 2476.0089999763295,
+          "ttft_ms": 2504.9106999649666,
+          "elapsed_ms": 2998.0237999698147,
+          "reused": 368
+        }
+      ],
+      "admissions": {
+        "latency": 5,
+        "pressure": 2,
+        "age": 9
+      },
+      "scenario": "mixed",
+      "seed": 5,
+      "policy": "adaptive",
+      "warm": false,
+      "pages": 68,
+      "evictions": 40,
+      "reused": 2528,
+      "prompt": 4096,
+      "output_tps": 210.57102057445562,
+      "completions_s": 5.26427551436139,
+      "ttft_p50": 786.0343999636825,
+      "ttft_p95": 2386.247274989728,
+      "ttft_worst": 2504.9106999649666,
+      "max_admit_ms": 2476.0089999763295,
+      "ttft_by_tenant": {
+        "a": 2024.0345749916742,
+        "b": 123.60769997758325,
+        "c": 1260.9809249697719,
+        "d": 922.7269499679096
+      }
+    },
+    {
+      "seconds": 3.0752147000166588,
+      "steps": 180,
+      "peak_busy_pages": 68,
+      "peak_logical_pages": 88,
+      "max_saved_pages": 23,
+      "rows": [
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 0.5742000066675246,
+          "ttft_ms": 99.41830002935603,
+          "elapsed_ms": 972.6547000464052,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 99.64990004664287,
+          "ttft_ms": 209.6119000343606,
+          "elapsed_ms": 1273.6685000127181,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 32,
+          "sha256": "66a246fa7fd4686cac632dfe7a61dad197d3794d252a7f6615da852ab1960d31",
+          "wait_ms": 209.88530002068728,
+          "ttft_ms": 383.17700003972277,
+          "elapsed_ms": 714.4421000266448,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 16,
+          "sha256": "afd0aad89561ba43466c897f64dc59d83db8bf10e54f741b97509ab00dbf6826",
+          "wait_ms": 714.5571000291966,
+          "ttft_ms": 774.1462000412866,
+          "elapsed_ms": 1122.5602000486106,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 64,
+          "sha256": "9b667ce0cb947816d6b1e4df9be8040026ba5d7f503a5dc6a53995a1c8d74eac",
+          "wait_ms": 774.2983000352979,
+          "ttft_ms": 835.8531000558287,
+          "elapsed_ms": 1936.90610001795,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 32,
+          "sha256": "acccf80d7c7ba511741301b2b92a30786b0c135fc2e613f83ca5797e64f76eeb",
+          "wait_ms": 836.0133000533096,
+          "ttft_ms": 864.5037000533193,
+          "elapsed_ms": 1457.324700022582,
+          "reused": 112
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 972.8182000108063,
+          "ttft_ms": 1082.0963000296615,
+          "elapsed_ms": 2079.748500022106,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1082.3341000359505,
+          "ttft_ms": 1111.7177000269294,
+          "elapsed_ms": 1273.6768000177108,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 16,
+          "sha256": "80b42fa400a94e8b02fa8215a3e9b2b63e5fa37b251e1cb5af9b138425dcbea8",
+          "wait_ms": 1273.8815000047907,
+          "ttft_ms": 1435.432500031311,
+          "elapsed_ms": 1596.0275000543334,
+          "reused": 32
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 1596.183400019072,
+          "ttft_ms": 1657.1792000322603,
+          "elapsed_ms": 2423.065500042867,
+          "reused": 128
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 1657.3623000294901,
+          "ttft_ms": 1768.2897000340745,
+          "elapsed_ms": 1926.2666000286117,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 1926.419400027953,
+          "ttft_ms": 1955.1746000070125,
+          "elapsed_ms": 2433.8441000436433,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 64,
+          "sha256": "e193ce75a02765f2facb03305e5f056c3e46cb96c7ba67abfa5139cbade609c3",
+          "wait_ms": 2079.947300022468,
+          "ttft_ms": 2251.6204999992624,
+          "elapsed_ms": 3044.532000028994,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 48,
+          "sha256": "0e54d3b571779de22118fe40935d4a3ddadd040e9f4a698ddb911c8c85ea30a8",
+          "wait_ms": 2423.175000003539,
+          "ttft_ms": 2482.806700048968,
+          "elapsed_ms": 3054.7674000263214,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 2483.0368000548333,
+          "ttft_ms": 2546.683900000062,
+          "elapsed_ms": 2896.273000049405,
+          "reused": 128
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 48,
+          "sha256": "4457d7a0d2b109d77d58fcecdfe3935de9c29e1ac6d40ce4ecbaaa92287e617d",
+          "wait_ms": 2546.9410000368953,
+          "ttft_ms": 2576.6392000368796,
+          "elapsed_ms": 3075.198900012765,
+          "reused": 368
+        }
+      ],
+      "admissions": {
+        "fifo": 16
+      },
+      "scenario": "mixed",
+      "seed": 5,
+      "policy": "fifo",
+      "warm": false,
+      "pages": 68,
+      "evictions": 122,
+      "reused": 1248,
+      "prompt": 4096,
+      "output_tps": 208.11555043507468,
+      "completions_s": 5.202888760876867,
+      "ttft_p50": 1273.5751000291202,
+      "ttft_p95": 2554.1727250092663,
+      "ttft_worst": 2576.6392000368796,
+      "max_admit_ms": 2546.9410000368953,
+      "ttft_by_tenant": {
+        "a": 1661.717300026794,
+        "b": 1239.3274250498507,
+        "c": 1226.2447250250261,
+        "d": 1381.298175023403
+      }
+    },
+    {
+      "seconds": 2.1959077999927104,
+      "steps": 133,
+      "peak_busy_pages": 68,
+      "peak_logical_pages": 130,
+      "max_saved_pages": 67,
+      "rows": [
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "0d9d29865bcd01a741f0f807338bf934003ccbfc1bd506941aae551cfd54e5da",
+          "wait_ms": 1.4399999636225402,
+          "ttft_ms": 99.50409998418763,
+          "elapsed_ms": 917.44240000844,
+          "reused": 0
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "fb7bf7df6154af244c8b39482051e949825d8b04a428c9438b9c696f7f2378d4",
+          "wait_ms": 129.79849998373538,
+          "ttft_ms": 238.9279999770224,
+          "elapsed_ms": 1257.6520000002347,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 32,
+          "sha256": "66a246fa7fd4686cac632dfe7a61dad197d3794d252a7f6615da852ab1960d31",
+          "wait_ms": 1258.0822000163607,
+          "ttft_ms": 1430.3003000095487,
+          "elapsed_ms": 1836.3312999717891,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 16,
+          "sha256": "afd0aad89561ba43466c897f64dc59d83db8bf10e54f741b97509ab00dbf6826",
+          "wait_ms": 335.6165000004694,
+          "ttft_ms": 395.35959996283054,
+          "elapsed_ms": 578.4353999770246,
+          "reused": 0
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 64,
+          "sha256": "9b667ce0cb947816d6b1e4df9be8040026ba5d7f503a5dc6a53995a1c8d74eac",
+          "wait_ms": 917.9498999728821,
+          "ttft_ms": 948.0220999685116,
+          "elapsed_ms": 1975.4719999618828,
+          "reused": 112
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 32,
+          "sha256": "acccf80d7c7ba511741301b2b92a30786b0c135fc2e613f83ca5797e64f76eeb",
+          "wait_ms": 578.9484999841079,
+          "ttft_ms": 638.5948999668472,
+          "elapsed_ms": 1103.5564999911003,
+          "reused": 0
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 64,
+          "sha256": "08fc00ea040678910ee5efcb1d85e98180218f81ed0b613f1d2446cbbc5188eb",
+          "wait_ms": 1103.9903999771923,
+          "ttft_ms": 1139.9852000176907,
+          "elapsed_ms": 2039.4550999626517,
+          "reused": 240
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 239.76450000191107,
+          "ttft_ms": 272.44219998829067,
+          "elapsed_ms": 544.3067000014707,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 16,
+          "sha256": "80b42fa400a94e8b02fa8215a3e9b2b63e5fa37b251e1cb5af9b138425dcbea8",
+          "wait_ms": 1430.7522000162862,
+          "ttft_ms": 1460.9811999835074,
+          "elapsed_ms": 1648.3427999773994,
+          "reused": 368
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 48,
+          "sha256": "aa00d424561cf2dba43e1fb4cd18161089f0c849e75f283692abeba21f4e99ba",
+          "wait_ms": 273.15389999421313,
+          "ttft_ms": 301.7649999819696,
+          "elapsed_ms": 1081.218599982094,
+          "reused": 240
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 16,
+          "sha256": "e430382e786c8ae180379ffbd12d2451db8d68bf5a350468f405cbdc6028f18e",
+          "wait_ms": 100.42319999774918,
+          "ttft_ms": 128.91379999928176,
+          "elapsed_ms": 521.9989999895915,
+          "reused": 240
+        },
+        {
+          "tenant": "c",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 948.7820999929681,
+          "ttft_ms": 1058.9107999694534,
+          "elapsed_ms": 1614.9592999718152,
+          "reused": 0
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 64,
+          "sha256": "c95eac490191b830815db4f4c17817acf8713810f98da9b09453872f1bbfa29e",
+          "wait_ms": 1461.383100016974,
+          "ttft_ms": 1492.1542999800295,
+          "elapsed_ms": 2195.8844999899156,
+          "reused": 368
+        },
+        {
+          "tenant": "b",
+          "prompt": 128,
+          "output": 48,
+          "sha256": "0e54d3b571779de22118fe40935d4a3ddadd040e9f4a698ddb911c8c85ea30a8",
+          "wait_ms": 395.93339996645227,
+          "ttft_ms": 424.7223999700509,
+          "elapsed_ms": 1114.3191999872215,
+          "reused": 112
+        },
+        {
+          "tenant": "d",
+          "prompt": 256,
+          "output": 32,
+          "sha256": "7a243779560a39d5f4e95c7d28287c60ad7a8763a7bc1e3e68e7cade65a79c8c",
+          "wait_ms": 302.43320000590757,
+          "ttft_ms": 334.705599991139,
+          "elapsed_ms": 795.1364999753423,
+          "reused": 240
+        },
+        {
+          "tenant": "a",
+          "prompt": 384,
+          "output": 48,
+          "sha256": "4457d7a0d2b109d77d58fcecdfe3935de9c29e1ac6d40ce4ecbaaa92287e617d",
+          "wait_ms": 1648.594599973876,
+          "ttft_ms": 1682.6107999659143,
+          "elapsed_ms": 2185.769599978812,
+          "reused": 368
+        }
+      ],
+      "admissions": {
+        "prefix": 16
+      },
+      "scenario": "mixed",
+      "seed": 5,
+      "policy": "prefix",
+      "warm": false,
+      "pages": 68,
+      "evictions": 47,
+      "reused": 2528,
+      "prompt": 4096,
+      "output_tps": 291.4512166686254,
+      "completions_s": 7.286280416715636,
+      "ttft_p50": 531.658649968449,
+      "ttft_p95": 1539.7684249765007,
+      "ttft_worst": 1682.6107999659143,
+      "max_admit_ms": 1648.594599973876,
+      "ttft_by_tenant": {
+        "a": 1516.51164998475,
+        "b": 601.67474996706,
+        "c": 606.8284749926534,
+        "d": 286.9601999846054
+      }
+    }
+  ],
+  "finish": "2026-12-27T15:07:33.306379+00:00"
+}

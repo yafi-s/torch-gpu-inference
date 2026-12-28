@@ -1,0 +1,182 @@
+{
+  "processes": [
+    {
+      "engine": "vllm",
+      "round": 6,
+      "position": 0,
+      "loading": [
+        "INFO 12-27 11:45:26 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 11:45:29 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 11:45:35 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+        "INFO 12-27 11:45:35 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+        "INFO 12-27 11:45:35 [model_runner.py:472] Model loading took 5.28 GiB memory and 8.282897 seconds",
+        "INFO 12-27 11:45:35 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 11:45:43 [backends.py:1122] [backbone] Dynamo bytecode transform time: 7.72 s",
+        "INFO 12-27 11:45:45 [kv_cache_utils.py:1200] GPU KV cache size: 2,880 tokens, Maximum concurrency for 2,560 tokens per request: 1.12x",
+        "INFO 12-27 11:45:46 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB"
+      ],
+      "min_commit_headroom_mib": 1044.0,
+      "peak_device_used_mib": 6251.0
+    },
+    {
+      "engine": "control",
+      "round": 6,
+      "position": 1,
+      "loading": [],
+      "min_commit_headroom_mib": 1859.0,
+      "peak_device_used_mib": 5551.0
+    },
+    {
+      "engine": "bounded",
+      "round": 6,
+      "position": 2,
+      "loading": [],
+      "min_commit_headroom_mib": 1671.0,
+      "peak_device_used_mib": 4889.0
+    },
+    {
+      "engine": "torch",
+      "round": 6,
+      "position": 3,
+      "loading": [],
+      "min_commit_headroom_mib": 1784.0,
+      "peak_device_used_mib": 4541.0
+    },
+    {
+      "engine": "control",
+      "round": 7,
+      "position": 0,
+      "loading": [],
+      "min_commit_headroom_mib": 1715.0,
+      "peak_device_used_mib": 5551.0
+    },
+    {
+      "engine": "bounded",
+      "round": 7,
+      "position": 1,
+      "loading": [],
+      "min_commit_headroom_mib": 1619.0,
+      "peak_device_used_mib": 4889.0
+    },
+    {
+      "engine": "torch",
+      "round": 7,
+      "position": 2,
+      "loading": [],
+      "min_commit_headroom_mib": 1941.0,
+      "peak_device_used_mib": 4541.0
+    },
+    {
+      "engine": "vllm",
+      "round": 7,
+      "position": 3,
+      "loading": [
+        "INFO 12-27 11:52:49 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 11:52:52 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 11:52:56 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+        "INFO 12-27 11:52:56 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+        "INFO 12-27 11:52:56 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.671762 seconds",
+        "INFO 12-27 11:52:56 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 11:53:03 [backends.py:1122] [backbone] Dynamo bytecode transform time: 7.26 s",
+        "INFO 12-27 11:53:05 [kv_cache_utils.py:1200] GPU KV cache size: 2,880 tokens, Maximum concurrency for 2,560 tokens per request: 1.12x",
+        "INFO 12-27 11:53:05 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB"
+      ],
+      "min_commit_headroom_mib": 1009.0,
+      "peak_device_used_mib": 6251.0
+    },
+    {
+      "engine": "bounded",
+      "round": 8,
+      "position": 0,
+      "loading": [],
+      "min_commit_headroom_mib": 1710.0,
+      "peak_device_used_mib": 4889.0
+    },
+    {
+      "engine": "torch",
+      "round": 8,
+      "position": 1,
+      "loading": [],
+      "min_commit_headroom_mib": 1855.0,
+      "peak_device_used_mib": 4541.0
+    },
+    {
+      "engine": "vllm",
+      "round": 8,
+      "position": 2,
+      "loading": [
+        "INFO 12-27 11:55:16 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 11:55:19 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 11:55:23 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+        "INFO 12-27 11:55:23 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+        "INFO 12-27 11:55:23 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.738530 seconds",
+        "INFO 12-27 11:55:23 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 11:55:30 [backends.py:1122] [backbone] Dynamo bytecode transform time: 7.24 s",
+        "INFO 12-27 11:55:32 [kv_cache_utils.py:1200] GPU KV cache size: 2,880 tokens, Maximum concurrency for 2,560 tokens per request: 1.12x",
+        "INFO 12-27 11:55:32 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB"
+      ],
+      "min_commit_headroom_mib": 894.0,
+      "peak_device_used_mib": 6251.0
+    },
+    {
+      "engine": "control",
+      "round": 8,
+      "position": 3,
+      "loading": [],
+      "min_commit_headroom_mib": 1174.0,
+      "peak_device_used_mib": 5551.0
+    },
+    {
+      "engine": "torch",
+      "round": 9,
+      "position": 0,
+      "loading": [],
+      "min_commit_headroom_mib": 2125.0,
+      "peak_device_used_mib": 4541.0
+    },
+    {
+      "engine": "vllm",
+      "round": 9,
+      "position": 1,
+      "loading": [
+        "INFO 12-27 11:57:50 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 11:57:52 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 11:57:56 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+        "INFO 12-27 11:57:56 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+        "INFO 12-27 11:57:56 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.612264 seconds",
+        "INFO 12-27 11:57:56 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 11:58:03 [backends.py:1122] [backbone] Dynamo bytecode transform time: 7.15 s",
+        "INFO 12-27 11:58:05 [kv_cache_utils.py:1200] GPU KV cache size: 2,880 tokens, Maximum concurrency for 2,560 tokens per request: 1.12x",
+        "INFO 12-27 11:58:06 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB"
+      ],
+      "min_commit_headroom_mib": 1137.0,
+      "peak_device_used_mib": 6251.0
+    },
+    {
+      "engine": "control",
+      "round": 9,
+      "position": 2,
+      "loading": [],
+      "min_commit_headroom_mib": 1837.0,
+      "peak_device_used_mib": 5551.0
+    },
+    {
+      "engine": "bounded",
+      "round": 9,
+      "position": 3,
+      "loading": [],
+      "min_commit_headroom_mib": 1701.0,
+      "peak_device_used_mib": 4889.0
+    }
+  ],
+  "notes": "Round 7 vLLM was restarted after the host commit guard interrupted warmup. All recorded runs use the same settings. Only complete processes are timed.",
+  "interruptions": [
+    {
+      "round": 7,
+      "engine": "vllm",
+      "remaining_system_commit_mib": 530,
+      "timed_groups": 0,
+      "record": "incomplete/direct-7b-wave-vllm-7.json"
+    }
+  ]
+}

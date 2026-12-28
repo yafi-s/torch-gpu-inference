@@ -1,0 +1,104 @@
+[
+  {
+    "position": 0,
+    "run": 1,
+    "engine": "vllm",
+    "headroom_mib": 907.0,
+    "peak_device_mib": 6248.0,
+    "log": [
+      "INFO 12-27 12:40:47 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 12:40:51 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 12:40:51 [monitor.py:48] [backbone] Starting torch.compile",
+      "INFO 12-27 12:41:00 [kv_cache_utils.py:1200] GPU KV cache size: 2,576 tokens, Maximum concurrency for 2,560 tokens per request: 1.01x",
+      "INFO 12-27 12:41:01 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB",
+      "INFO 12-27 12:41:02 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:41:02 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:41:05 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:41:12 [block_pool.py:933] Successfully reset prefix cache"
+    ]
+  },
+  {
+    "position": 1,
+    "run": 1,
+    "engine": "bounded",
+    "headroom_mib": 1564.0,
+    "peak_device_mib": 4884.0,
+    "log": []
+  },
+  {
+    "position": 2,
+    "run": 1,
+    "engine": "torch",
+    "headroom_mib": 1812.0,
+    "peak_device_mib": 4534.0,
+    "log": []
+  },
+  {
+    "position": 0,
+    "run": 2,
+    "engine": "bounded",
+    "headroom_mib": 1525.0,
+    "peak_device_mib": 4884.0,
+    "log": []
+  },
+  {
+    "position": 1,
+    "run": 2,
+    "engine": "torch",
+    "headroom_mib": 2392.0,
+    "peak_device_mib": 4534.0,
+    "log": []
+  },
+  {
+    "position": 2,
+    "run": 2,
+    "engine": "vllm",
+    "headroom_mib": 1649.0,
+    "peak_device_mib": 6248.0,
+    "log": [
+      "INFO 12-27 12:43:16 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 12:43:20 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 12:43:20 [monitor.py:48] [backbone] Starting torch.compile",
+      "INFO 12-27 12:43:29 [kv_cache_utils.py:1200] GPU KV cache size: 2,576 tokens, Maximum concurrency for 2,560 tokens per request: 1.01x",
+      "INFO 12-27 12:43:30 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB",
+      "INFO 12-27 12:43:30 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:43:31 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:43:38 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:43:46 [block_pool.py:933] Successfully reset prefix cache"
+    ]
+  },
+  {
+    "position": 0,
+    "run": 3,
+    "engine": "torch",
+    "headroom_mib": 2511.0,
+    "peak_device_mib": 4534.0,
+    "log": []
+  },
+  {
+    "position": 1,
+    "run": 3,
+    "engine": "vllm",
+    "headroom_mib": 745.0,
+    "peak_device_mib": 6248.0,
+    "log": [
+      "INFO 12-27 12:44:27 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 12:44:31 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 12:44:31 [monitor.py:48] [backbone] Starting torch.compile",
+      "INFO 12-27 12:44:40 [kv_cache_utils.py:1200] GPU KV cache size: 2,576 tokens, Maximum concurrency for 2,560 tokens per request: 1.01x",
+      "INFO 12-27 12:44:41 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.02 GiB",
+      "INFO 12-27 12:44:41 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:44:42 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:44:51 [block_pool.py:933] Successfully reset prefix cache",
+      "INFO 12-27 12:44:53 [block_pool.py:933] Successfully reset prefix cache"
+    ]
+  },
+  {
+    "position": 2,
+    "run": 3,
+    "engine": "bounded",
+    "headroom_mib": 2047.0,
+    "peak_device_mib": 4884.0,
+    "log": []
+  }
+]

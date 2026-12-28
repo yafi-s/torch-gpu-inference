@@ -1,0 +1,266 @@
+{
+  "config": {
+    "version": "8d5e582b234d7c30e3d42fdaf3352280c2143c03",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "python": "3.12.10",
+    "torch": "2.14.1+cu132",
+    "cuda": "13.2",
+    "driver": "621.01",
+    "model": "Qwen2.5-7B-Instruct-AWQ",
+    "source": "5589175bd3ba8ced31b19b38ddd60715ea7779fdd8b3653f73eb973ee44dc76a"
+  },
+  "summary": [
+    {
+      "scenario": "independent",
+      "engine": "vllm",
+      "requests": 48,
+      "rates": [
+        124.55953940495382,
+        123.98259056833858,
+        123.99537259900568
+      ],
+      "tokens_per_s": 123.99537259900568,
+      "ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "paired_ratio": 1.0,
+      "first_equal": 48,
+      "identical": 48,
+      "ttft_ms": 3551.64755001897,
+      "ttft_p95_ms": 7211.291014996822,
+      "max_submit_delay": 4.676299984566867,
+      "tpot_ms": 17.61475079397242,
+      "max_gap_ms": 165.85180000402033,
+      "meets_target": 9,
+      "prompt_tokens": 36864,
+      "hit_tokens": 0,
+      "hit_rate": 0.0
+    },
+    {
+      "scenario": "independent",
+      "engine": "bounded",
+      "requests": 48,
+      "rates": [
+        123.894063993701,
+        123.64086063371208,
+        123.32886230012701
+      ],
+      "tokens_per_s": 123.64086063371208,
+      "ratios": [
+        0.9946573709694821,
+        0.9972437264533675,
+        0.9946247163510357
+      ],
+      "paired_ratio": 0.9946573709694821,
+      "first_equal": 48,
+      "identical": 40,
+      "ttft_ms": 3636.6937000129838,
+      "ttft_p95_ms": 7326.081524990149,
+      "max_submit_delay": 1.1603000457398593,
+      "tpot_ms": 18.994020634896252,
+      "max_gap_ms": 182.83150001661852,
+      "meets_target": 9,
+      "prompt_tokens": 36864,
+      "hit_tokens": 0,
+      "hit_rate": 0.0
+    },
+    {
+      "scenario": "independent",
+      "engine": "torch",
+      "requests": 48,
+      "rates": [
+        147.9218375815341,
+        147.35726049708398,
+        147.29550281331393
+      ],
+      "tokens_per_s": 147.35726049708398,
+      "ratios": [
+        1.187559285207594,
+        1.1885318722700942,
+        1.187911288348313
+      ],
+      "paired_ratio": 1.187911288348313,
+      "first_equal": 48,
+      "identical": 30,
+      "ttft_ms": 2941.367099992931,
+      "ttft_p95_ms": 6031.442699980106,
+      "max_submit_delay": 1.1724000214599073,
+      "tpot_ms": 16.27597380946908,
+      "max_gap_ms": 130.42669999413192,
+      "meets_target": 9,
+      "prompt_tokens": 36864,
+      "hit_tokens": 0,
+      "hit_rate": 0.0
+    },
+    {
+      "scenario": "shared",
+      "engine": "vllm",
+      "requests": 48,
+      "rates": [
+        423.60854830537716,
+        420.03665065854995,
+        420.16830859088617
+      ],
+      "tokens_per_s": 420.16830859088617,
+      "ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "paired_ratio": 1.0,
+      "first_equal": 48,
+      "identical": 48,
+      "ttft_ms": 997.0311500073876,
+      "ttft_p95_ms": 1678.3116000005975,
+      "max_submit_delay": 3.45509999897331,
+      "tpot_ms": 13.690884127595742,
+      "max_gap_ms": 168.10079995775595,
+      "meets_target": 24,
+      "prompt_tokens": 36864,
+      "hit_tokens": 28800,
+      "hit_rate": 0.78125
+    },
+    {
+      "scenario": "shared",
+      "engine": "bounded",
+      "requests": 48,
+      "rates": [
+        414.2894583888212,
+        412.3256539950265,
+        410.884259844447
+      ],
+      "tokens_per_s": 412.3256539950265,
+      "ratios": [
+        0.9780007038247068,
+        0.9816420861097862,
+        0.9779039766764538
+      ],
+      "paired_ratio": 0.9780007038247068,
+      "first_equal": 48,
+      "identical": 42,
+      "ttft_ms": 1000.4530999867711,
+      "ttft_p95_ms": 1749.1734999872278,
+      "max_submit_delay": 1.1177000124007463,
+      "tpot_ms": 14.76119206349794,
+      "max_gap_ms": 197.40770000498742,
+      "meets_target": 24,
+      "prompt_tokens": 36864,
+      "hit_tokens": 28800,
+      "hit_rate": 0.78125
+    },
+    {
+      "scenario": "shared",
+      "engine": "torch",
+      "requests": 48,
+      "rates": [
+        460.62928618073875,
+        460.0729467148477,
+        460.38329786530454
+      ],
+      "tokens_per_s": 460.38329786530454,
+      "ratios": [
+        1.0873937460031462,
+        1.0953161967974159,
+        1.095711619491929
+      ],
+      "paired_ratio": 1.0953161967974159,
+      "first_equal": 48,
+      "identical": 33,
+      "ttft_ms": 842.5254500180017,
+      "ttft_p95_ms": 1504.537415021332,
+      "max_submit_delay": 1.0915000457316637,
+      "tpot_ms": 13.836041270267396,
+      "max_gap_ms": 159.1966000269167,
+      "meets_target": 24,
+      "prompt_tokens": 36864,
+      "hit_tokens": 28800,
+      "hit_rate": 0.78125
+    },
+    {
+      "scenario": "arrivals",
+      "engine": "vllm",
+      "requests": 72,
+      "rates": [
+        220.55385927407306,
+        219.60339769347215,
+        219.22536517437473
+      ],
+      "tokens_per_s": 219.60339769347215,
+      "ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "paired_ratio": 1.0,
+      "first_equal": 72,
+      "identical": 72,
+      "ttft_ms": 1265.3851500130259,
+      "ttft_p95_ms": 2306.108590005897,
+      "max_submit_delay": 95.15210001263767,
+      "tpot_ms": 18.68767936534751,
+      "max_gap_ms": 628.5124999703839,
+      "meets_target": 15,
+      "prompt_tokens": 36864,
+      "hit_tokens": 9216,
+      "hit_rate": 0.25
+    },
+    {
+      "scenario": "arrivals",
+      "engine": "bounded",
+      "requests": 72,
+      "rates": [
+        218.98495171330072,
+        218.05022301305766,
+        217.46897403806963
+      ],
+      "tokens_per_s": 218.05022301305766,
+      "ratios": [
+        0.9928865105061584,
+        0.9929273649828386,
+        0.9919881938164042
+      ],
+      "paired_ratio": 0.9928865105061584,
+      "first_equal": 71,
+      "identical": 57,
+      "ttft_ms": 1503.7108499731403,
+      "ttft_p95_ms": 2847.5917449989356,
+      "max_submit_delay": 180.7583000161685,
+      "tpot_ms": 18.623665079108573,
+      "max_gap_ms": 184.5156999770552,
+      "meets_target": 18,
+      "prompt_tokens": 36864,
+      "hit_tokens": 9216,
+      "hit_rate": 0.25
+    },
+    {
+      "scenario": "arrivals",
+      "engine": "torch",
+      "requests": 72,
+      "rates": [
+        251.2815029447207,
+        250.4331792936631,
+        250.60845154131937
+      ],
+      "tokens_per_s": 250.60845154131937,
+      "ratios": [
+        1.1393203627077033,
+        1.1403884544774847,
+        1.1431544490391525
+      ],
+      "paired_ratio": 1.1403884544774847,
+      "first_equal": 70,
+      "identical": 49,
+      "ttft_ms": 1013.7876000138931,
+      "ttft_p95_ms": 1932.608885029913,
+      "max_submit_delay": 54.276500013656914,
+      "tpot_ms": 16.262568254393365,
+      "max_gap_ms": 130.16229995992035,
+      "meets_target": 33,
+      "prompt_tokens": 36864,
+      "hit_tokens": 9216,
+      "hit_rate": 0.25
+    }
+  ]
+}

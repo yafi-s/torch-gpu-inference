@@ -1,0 +1,18 @@
+{
+  "model.embed_tokens.weight": {
+    "shape": [
+      152064,
+      3584
+    ],
+    "identical": true,
+    "sha256": "142aae5a64223b5bfb4d1140701f61e789ede4cfd03b26940a8c09169c87bf91"
+  },
+  "lm_head.weight": {
+    "shape": [
+      152064,
+      3584
+    ],
+    "identical": true,
+    "sha256": "e0e9f119b19854042fab1ca92f66736bca1b2ced7158aadbf699186375bc0a9b"
+  }
+}

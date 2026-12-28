@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "n": 4608,
+      "k": 3584,
+      "packed_words": 2080512,
+      "identical": true,
+      "chunked_projections": 1,
+      "conversion_source_sha256": "8264ce0d0d7824a3b860a4ffe78ab98472dc88d70a3fdbcd9afa1f973bc2f9dd"
+    },
+    {
+      "n": 3584,
+      "k": 3584,
+      "packed_words": 1618176,
+      "identical": true,
+      "chunked_projections": 1,
+      "conversion_source_sha256": "8264ce0d0d7824a3b860a4ffe78ab98472dc88d70a3fdbcd9afa1f973bc2f9dd"
+    },
+    {
+      "n": 37888,
+      "k": 3584,
+      "packed_words": 17106432,
+      "identical": true,
+      "chunked_projections": 1,
+      "conversion_source_sha256": "8264ce0d0d7824a3b860a4ffe78ab98472dc88d70a3fdbcd9afa1f973bc2f9dd"
+    },
+    {
+      "n": 3584,
+      "k": 18944,
+      "packed_words": 8553216,
+      "identical": true,
+      "chunked_projections": 1,
+      "conversion_source_sha256": "8264ce0d0d7824a3b860a4ffe78ab98472dc88d70a3fdbcd9afa1f973bc2f9dd"
+    }
+  ],
+  "seed": 4521,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "torch": "2.14.1+cu132"
+}

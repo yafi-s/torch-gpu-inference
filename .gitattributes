@@ -1,0 +1,11 @@
+
+# Preserve byte-hashed recorded evidence across operating systems.
+docs/benchmarks/real-model/** -text whitespace=cr-at-eol
+docs/benchmarks/real-model-radix/** -text whitespace=cr-at-eol
+evidence/** -text whitespace=cr-at-eol
+*.cu text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.rs text eol=lf

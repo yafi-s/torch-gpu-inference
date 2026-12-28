@@ -1,0 +1,71 @@
+{
+  "config": {
+    "version": "42eb14802cc679ec0ed97390a52f34d82ff6915c",
+    "checkpoint": "Qwen2.5-7B-Instruct-AWQ",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "kv_bytes": 946649088,
+    "head": "gather",
+    "math": "fp16_64",
+    "graphs": false,
+    "pages": 2001,
+    "page_size": 16,
+    "context": 32016,
+    "layers": 28,
+    "chunk": 512,
+    "limit": 16,
+    "sharing": false,
+    "lookahead": 0
+  },
+  "length": 4096,
+  "depth": 0.9,
+  "at": 3646,
+  "input": "400c4b997c537b2f0cdae1249bf1c2044eae9b5bd05391ab92ee53dbb1e84dc6",
+  "label": "PEARL",
+  "order": [
+    "tiled",
+    "sdpa"
+  ],
+  "results": {
+    "tiled": {
+      "method": "tiled",
+      "ttft_ms": 1025.416899996344,
+      "elapsed_ms": 1052.0680000190623,
+      "ids": [
+        81255,
+        43,
+        151645
+      ],
+      "output": "PEARL",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4806164992,
+      "reserved_bytes": 4961861632,
+      "tiled_calls": 224,
+      "retries": 0,
+      "end_temp": 64,
+      "exact": true
+    },
+    "sdpa": {
+      "method": "sdpa",
+      "ttft_ms": 1141.5768999722786,
+      "elapsed_ms": 1167.4287999630906,
+      "ids": [
+        81255,
+        43,
+        151645
+      ],
+      "output": "PEARL",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4814070272,
+      "reserved_bytes": 5081399296,
+      "tiled_calls": 0,
+      "retries": 0,
+      "end_temp": 64,
+      "exact": true
+    }
+  },
+  "complete": true
+}

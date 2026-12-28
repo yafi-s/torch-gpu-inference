@@ -1,0 +1,73 @@
+{
+  "config": {
+    "version": "42eb14802cc679ec0ed97390a52f34d82ff6915c",
+    "checkpoint": "Qwen2.5-7B-Instruct-AWQ",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "kv_bytes": 946649088,
+    "head": "gather",
+    "math": "fp16_64",
+    "graphs": false,
+    "pages": 2001,
+    "page_size": 16,
+    "context": 32016,
+    "layers": 28,
+    "chunk": 512,
+    "limit": 16,
+    "sharing": false,
+    "lookahead": 0
+  },
+  "length": 512,
+  "depth": 0.5,
+  "at": 246,
+  "input": "e750069743ed9320861519354fdcad2f0e10e8fb46a1201aaa53c83d445be16b",
+  "label": "CRIMSON",
+  "order": [
+    "tiled",
+    "sdpa"
+  ],
+  "results": {
+    "tiled": {
+      "method": "tiled",
+      "ttft_ms": 118.71439998503774,
+      "elapsed_ms": 158.46960002090782,
+      "ids": [
+        8973,
+        1791,
+        2703,
+        151645
+      ],
+      "output": "CRIMSON",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4797775872,
+      "reserved_bytes": 4940890112,
+      "tiled_calls": 28,
+      "retries": 0,
+      "end_temp": 61,
+      "exact": true
+    },
+    "sdpa": {
+      "method": "sdpa",
+      "ttft_ms": 120.43930002255365,
+      "elapsed_ms": 169.65870000422,
+      "ids": [
+        8973,
+        1791,
+        2703,
+        151645
+      ],
+      "output": "CRIMSON",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4796727296,
+      "reserved_bytes": 4940890112,
+      "tiled_calls": 0,
+      "retries": 0,
+      "end_temp": 61,
+      "exact": true
+    }
+  },
+  "complete": true
+}

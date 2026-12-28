@@ -1,0 +1,46 @@
+{
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "torch": "2.5.1+cu124",
+  "threads": 2,
+  "model": "karpathy/tinyllamas stories260K; pretrained TinyStories model",
+  "model_revision": "0bd21da7698eaf29a0d7de3992de8a46ef624add",
+  "reference_revision": "350e04fe35433e6d2941dce5a1f53308f87058eb",
+  "model_sha256": "eec953f9d0f139e894ef8996302680e64b24813c7a98425424f5c85f7cf4abb1",
+  "command": "python python/benchmark.py",
+  "trials": 72,
+  "generated_tokens_per_request": 8,
+  "source_hash_format": "sha256-lf-normalized-text",
+  "source_sha256": {
+    "python/benchmark.py": "511645c1af659e1facb4d6bb361502263178ec6bf75b1f1af4739010484c2205",
+    "python/native.py": "4889234c402e00ead4bf1dcabf49a95781443fd468a08486f85c832b5487bf9a",
+    "python/test_serving.py": "2480d32e5cd111314d814a45da221e90ce206107b8b1ca511dcc104b266fee9a",
+    "python/demo.py": "203a2d3921a5aa18de218691cbe2a7ed537ff5402b9b004a50e642122b3cd2d0",
+    "python/serving.py": "73e6907f9ad0efca1192b5418c12fb68975cdc9d3de6f1e69c86478225134364",
+    "python/dense.py": "994d5c8cb11bfd0523e2f07f1aed90fb72de26182783e4346a217e6db75cdb29",
+    "python/download_model.py": "696a1d869240285464ae1e800fc72bc961b796bffb70b0acbc5beb65182ee83c",
+    "src/radix.rs": "f4a9a80346359a490f98ca2a101b20f914ff856706d4df9b67a338bb0bed820b",
+    "src/ffi.rs": "946144bfc8a09a2b6a21ff8b157c70292bfd472dee5d3c9235b188e7e34553e4",
+    "src/lib.rs": "202a3a5c5c538cafb30e1a51e3ff506f391318ee50fdec9593f080c944cd137a",
+    "python/reference/model.py": "54f35dbd347100c0066da93dfdf9f19c2ec1e8758bfffcedbdfdb09d5c343e1f",
+    "python/reference/LICENSE": "e87b912002f04cdfa837eaf7f70548ab79b9cb62a285495edf575f3da875aec4",
+    "python/reference/REVISION": "2892b717cb1e34ad2ae96e6ed7b44dbec29c3770c9f1b45e53408812ff439795",
+    "python/reference/ATTRIBUTION.md": "e43dfcff3a615872ceb92d456da4bd947bb788a6ad92c7060dc483d1a0b42167",
+    "python/reference/UPSTREAM_VERIFICATION.json": "d8281d4d678248667944fcf444bb268242907085a3a10375c06860dc3c19b663"
+  },
+  "binary_sha256": "b23e1d88c74cb4b2dbfc0202b5f1eeedb311ed949deffe96597b386a0efb4d49",
+  "artifact_sha256": {
+    "trials.jsonl": "edc6b5ef95ff2c99996fecdbcbfe80e9950ecefe87967e753768f98a2d77d035",
+    "summary.json": "cefe67b5be33833a092f7f0e18f9f4e95713c0e7656c71b565d00eefd29ce5ed"
+  },
+  "limitations": [
+    "CPU only; tiny pretrained model, no quality/adoption measurement.",
+    "Microbatch projections, one prefill/decode token per active request per step.",
+    "RSS sampled at step boundaries; includes interpreter/model/allocator and previous trials.",
+    "Payload bytes are retained KV arrays at step boundaries, excluding transient dense copies; not process-memory savings.",
+    "Dense baseline uses torch.cat growth and expanded heads; not an optimized dense serving system or paging-only comparison.",
+    "Warm prefix setup is included in total throughput; TTFT begins at request submission after setup.",
+    "Tiny batch latency percentiles have few samples; repetitions are not production SLO evidence."
+  ]
+}

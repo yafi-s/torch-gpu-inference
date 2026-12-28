@@ -1,0 +1,26 @@
+{
+  "model": "Qwen2.5-7B-Instruct-AWQ",
+  "frames": 111,
+  "elapsed_s": 28.234210729599,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "final": {
+    "completed": 104,
+    "cancelled": 1,
+    "failed": 0,
+    "rejected": 0,
+    "generated": 11281,
+    "prompt": 12413,
+    "reused": 5216,
+    "active": 0,
+    "queued": 0,
+    "evictions": 148,
+    "tokens_s": 292.0,
+    "ttft_p50_ms": 359.8908999993,
+    "ttft_p95_ms": 3089.8416650336,
+    "tpot_p50_ms": 10.580700007267296
+  },
+  "browser_checks": {
+    "generation": "A KV cache, or key-value cache, is a type of data caching that stores data in a simple key-value pair format, allowing for fast data retrieval based on the key. This caching mechanism is widely used to improve performance by reducing the need to access slower, more distant data sources like databases or APIs.",
+    "page_errors": []
+  }
+}

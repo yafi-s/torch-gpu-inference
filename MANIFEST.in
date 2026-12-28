@@ -1,0 +1,3 @@
+include Cargo.toml Cargo.lock LICENSE
+recursive-include src *.rs
+recursive-include torch_gpu *.cu *.css *.html *.js *.json

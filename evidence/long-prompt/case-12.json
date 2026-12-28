@@ -1,0 +1,73 @@
+{
+  "config": {
+    "version": "42eb14802cc679ec0ed97390a52f34d82ff6915c",
+    "checkpoint": "Qwen2.5-7B-Instruct-AWQ",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "kv_bytes": 946649088,
+    "head": "gather",
+    "math": "fp16_64",
+    "graphs": false,
+    "pages": 2001,
+    "page_size": 16,
+    "context": 32016,
+    "layers": 28,
+    "chunk": 512,
+    "limit": 16,
+    "sharing": false,
+    "lookahead": 0
+  },
+  "length": 32000,
+  "depth": 0.1,
+  "at": 3219,
+  "input": "b8d8a7a52d13cd56efaec1e9687edefd7c81fc10b10586404d070f68f677e83d",
+  "label": "SILVER",
+  "order": [
+    "sdpa",
+    "tiled"
+  ],
+  "results": {
+    "sdpa": {
+      "method": "sdpa",
+      "ttft_ms": 19167.178599978797,
+      "elapsed_ms": 19218.21279998403,
+      "ids": [
+        50,
+        1715,
+        3763,
+        151645
+      ],
+      "output": "SILVER",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 5315509760,
+      "reserved_bytes": 5469372416,
+      "tiled_calls": 0,
+      "retries": 0,
+      "end_temp": 75,
+      "exact": true
+    },
+    "tiled": {
+      "method": "tiled",
+      "ttft_ms": 12672.123299969826,
+      "elapsed_ms": 12723.62909995718,
+      "ids": [
+        50,
+        1715,
+        3763,
+        151645
+      ],
+      "output": "SILVER",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4860698112,
+      "reserved_bytes": 5085593600,
+      "tiled_calls": 1764,
+      "retries": 0,
+      "end_temp": 77,
+      "exact": true
+    }
+  },
+  "complete": true
+}

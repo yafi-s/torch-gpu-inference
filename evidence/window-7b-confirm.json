@@ -1,0 +1,448 @@
+{
+  "version": "0a061171df20de183f943ab48893cdda582e0789",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "torch": "2.11.0+cu128",
+  "model": "Qwen2.5-7B-Instruct-AWQ",
+  "kv": "int8",
+  "head": "windowed",
+  "compact_metadata": true,
+  "head_windows": {
+    "file_bytes": 289529856,
+    "device_bytes": 11698176,
+    "pinned_bytes": 11698176,
+    "window_rows": 3072,
+    "windows": 50,
+    "calls": 0,
+    "uploaded": 0
+  },
+  "prefill": "fp16_64",
+  "weights_mib": 3244.8349609375,
+  "cache_mib": 28.875,
+  "resident": 28,
+  "layers": 28,
+  "graphs": true,
+  "pages": 64,
+  "gpu_free_after_load_mib": 3750.0,
+  "load_s": 5.924423200020101,
+  "load_peak_allocated_mib": 3295.5908203125,
+  "stream_layout": null,
+  "trials": [
+    {
+      "batch": 1,
+      "index": 0,
+      "prompt": 128,
+      "output": 16,
+      "ids": [
+        [
+          624,
+          16,
+          17,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13
+        ]
+      ],
+      "prompt_sha256": [
+        "377f1271ec4200b6e565fe70aeabe28dd27f6c110bb2a90f2154bc5eada4c56a"
+      ],
+      "packed_prompts": 4,
+      "ttft_ms": [
+        52.68539994722232
+      ],
+      "seconds": 0.45821489999070764,
+      "total_tps": 34.918113750391946,
+      "decode_tps": 36.9916241070879,
+      "projection_upload_bytes": 0,
+      "vocabulary_upload_bytes": 4632477696,
+      "allocated_mib": 3313.28857421875,
+      "reserved_mib": 3384.0,
+      "gpu_free_mib": 3684.0
+    },
+    {
+      "batch": 1,
+      "index": 1,
+      "prompt": 128,
+      "output": 16,
+      "ids": [
+        [
+          624,
+          16,
+          17,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13
+        ]
+      ],
+      "prompt_sha256": [
+        "377f1271ec4200b6e565fe70aeabe28dd27f6c110bb2a90f2154bc5eada4c56a"
+      ],
+      "packed_prompts": 4,
+      "ttft_ms": [
+        51.36619997210801
+      ],
+      "seconds": 0.4515140999574214,
+      "total_tps": 35.4363241402845,
+      "decode_tps": 37.489071937422466,
+      "projection_upload_bytes": 0,
+      "vocabulary_upload_bytes": 4632477696,
+      "allocated_mib": 3313.28857421875,
+      "reserved_mib": 3384.0,
+      "gpu_free_mib": 3684.0
+    },
+    {
+      "batch": 4,
+      "index": 0,
+      "prompt": 128,
+      "output": 16,
+      "ids": [
+        [
+          624,
+          16,
+          17,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13
+        ],
+        [
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          24,
+          6176
+        ],
+        [
+          18,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          24,
+          6176,
+          51205,
+          624,
+          16,
+          19,
+          13,
+          576,
+          27645
+        ],
+        [
+          24,
+          6176,
+          51205,
+          624,
+          16,
+          19,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          19,
+          17,
+          6176,
+          51205,
+          624
+        ]
+      ],
+      "prompt_sha256": [
+        "377f1271ec4200b6e565fe70aeabe28dd27f6c110bb2a90f2154bc5eada4c56a",
+        "6321ea9ba934e5768bf8f1d3b5c6a2410c9c4c91934e017941593afb9a41e7d6",
+        "d04fd497df309d81ecd2956a55aa68d3b5fa5e5a06ff4cbb191dacf67e48b3c8",
+        "63f53b9b7fdcc3f08f305970b2399209c62d55ad53c1a6691c5cda87faaa0db4"
+      ],
+      "packed_prompts": 8,
+      "ttft_ms": [
+        138.9676000108011,
+        138.9676000108011,
+        138.9676000108011,
+        138.9676000108011
+      ],
+      "seconds": 0.5787654999876395,
+      "total_tps": 110.58019180715995,
+      "decode_tps": 136.44271112241458,
+      "projection_upload_bytes": 0,
+      "vocabulary_upload_bytes": 4632477696,
+      "allocated_mib": 3368.7333984375,
+      "reserved_mib": 3442.0,
+      "gpu_free_mib": 3626.0
+    },
+    {
+      "batch": 4,
+      "index": 1,
+      "prompt": 128,
+      "output": 16,
+      "ids": [
+        [
+          624,
+          16,
+          17,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13
+        ],
+        [
+          220,
+          18,
+          21,
+          6176,
+          51205,
+          624,
+          16,
+          18,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          24,
+          6176
+        ],
+        [
+          18,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          18,
+          24,
+          6176,
+          51205,
+          624,
+          16,
+          19,
+          13,
+          576,
+          27645
+        ],
+        [
+          24,
+          6176,
+          51205,
+          624,
+          16,
+          19,
+          13,
+          576,
+          27645,
+          5610,
+          220,
+          19,
+          17,
+          6176,
+          51205,
+          624
+        ]
+      ],
+      "prompt_sha256": [
+        "377f1271ec4200b6e565fe70aeabe28dd27f6c110bb2a90f2154bc5eada4c56a",
+        "6321ea9ba934e5768bf8f1d3b5c6a2410c9c4c91934e017941593afb9a41e7d6",
+        "d04fd497df309d81ecd2956a55aa68d3b5fa5e5a06ff4cbb191dacf67e48b3c8",
+        "63f53b9b7fdcc3f08f305970b2399209c62d55ad53c1a6691c5cda87faaa0db4"
+      ],
+      "packed_prompts": 12,
+      "ttft_ms": [
+        136.75360003253445,
+        136.75360003253445,
+        136.75360003253445,
+        136.75360003253445
+      ],
+      "seconds": 0.5456291000009514,
+      "total_tps": 117.29579672324735,
+      "decode_tps": 146.76019531825847,
+      "projection_upload_bytes": 0,
+      "vocabulary_upload_bytes": 4632477696,
+      "allocated_mib": 3368.7333984375,
+      "reserved_mib": 3442.0,
+      "gpu_free_mib": 3626.0
+    }
+  ],
+  "repeated_logits": [
+    [
+      "b16989991751532a1f752a458ffd6c698cb5a13b1a26730f818622990b2fc346",
+      "cf7af568b32850d4d96d461350b16a654aca6f9db2bcebec205c95b3e9567270",
+      "fb1c168954e1877136881e44c9136c71630e50425a257d780624b687c1461e79",
+      "0c7aba893b0ee6f25cf1b2e08f4bd9e8bbff1f779c66dababf942ca56d7f1a2f",
+      "4107a938241cb7e2568a469b55721cb4d6f9649b645ab049239b33bb21aa758d",
+      "9b90132aaed70c85e4194cfacb566f7db53cccdfcd64b488d5d0056c0d7be98f",
+      "a9d67d8985b0f25fd8a0b94f33aec04bbf1fbb8192621f825be4cc9d6d5ba2ee"
+    ],
+    [
+      "b16989991751532a1f752a458ffd6c698cb5a13b1a26730f818622990b2fc346",
+      "cf7af568b32850d4d96d461350b16a654aca6f9db2bcebec205c95b3e9567270",
+      "fb1c168954e1877136881e44c9136c71630e50425a257d780624b687c1461e79",
+      "0c7aba893b0ee6f25cf1b2e08f4bd9e8bbff1f779c66dababf942ca56d7f1a2f",
+      "4107a938241cb7e2568a469b55721cb4d6f9649b645ab049239b33bb21aa758d",
+      "9b90132aaed70c85e4194cfacb566f7db53cccdfcd64b488d5d0056c0d7be98f",
+      "a9d67d8985b0f25fd8a0b94f33aec04bbf1fbb8192621f825be4cc9d6d5ba2ee"
+    ]
+  ],
+  "compared_with": "resident-7b.json",
+  "reference_resident": 28,
+  "same_logits": true,
+  "checks": [
+    {
+      "request": "What is the capital of Japan? Give only the city.",
+      "output": "Tokyo",
+      "tokens": [
+        52854,
+        16032,
+        151645
+      ],
+      "reason": "stop"
+    },
+    {
+      "request": "What is 37 + 58? Return the number and nothing else.",
+      "output": "95",
+      "tokens": [
+        24,
+        20,
+        151645
+      ],
+      "reason": "stop"
+    },
+    {
+      "request": "Which planet is known as the Red Planet? Give only the name.",
+      "output": "Mars",
+      "tokens": [
+        44,
+        1561,
+        151645
+      ],
+      "reason": "stop"
+    },
+    {
+      "request": "In Python, write a single assignment that assigns 12 to a variable called size.",
+      "output": "Certainly! Here's how you can assign the value `12` to a variable called `size` in a single assignment statement:\n\n```python\nsize = 12\n```\n\nThis line of code creates a variable named `size",
+      "tokens": [
+        95456,
+        0,
+        5692,
+        594,
+        1246,
+        498,
+        646,
+        9793,
+        279,
+        897,
+        1565,
+        16,
+        17,
+        63,
+        311,
+        264,
+        3890,
+        2598,
+        1565,
+        2141,
+        63,
+        304,
+        264,
+        3175,
+        16319,
+        5114,
+        1447,
+        73594,
+        12669,
+        198,
+        2141,
+        284,
+        220,
+        16,
+        17,
+        198,
+        13874,
+        19324,
+        1986,
+        1555,
+        315,
+        2038,
+        11450,
+        264,
+        3890,
+        6941,
+        1565,
+        2141
+      ],
+      "reason": "length"
+    }
+  ],
+  "stream_end": null,
+  "graph_replays": 113,
+  "graph_buckets": [
+    [
+      1,
+      32
+    ],
+    [
+      4,
+      32
+    ]
+  ],
+  "head_end": {
+    "file_bytes": 289529856,
+    "device_bytes": 11698176,
+    "pinned_bytes": 11698176,
+    "window_rows": 3072,
+    "windows": 50,
+    "calls": 126,
+    "uploaded": 36480761856
+  },
+  "complete": true,
+  "retries": 0
+}

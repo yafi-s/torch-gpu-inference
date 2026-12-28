@@ -1,0 +1,71 @@
+{
+  "config": {
+    "version": "42eb14802cc679ec0ed97390a52f34d82ff6915c",
+    "checkpoint": "Qwen2.5-7B-Instruct-AWQ",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "kv_bytes": 946649088,
+    "head": "gather",
+    "math": "fp16_64",
+    "graphs": false,
+    "pages": 2001,
+    "page_size": 16,
+    "context": 32016,
+    "layers": 28,
+    "chunk": 512,
+    "limit": 16,
+    "sharing": false,
+    "lookahead": 0
+  },
+  "length": 16384,
+  "depth": 0.9,
+  "at": 14706,
+  "input": "2d5e167d903ddddab220fca9dfba46f323ed2ea1e846625480b2ad57ae00d5ed",
+  "label": "JADE",
+  "order": [
+    "tiled",
+    "sdpa"
+  ],
+  "results": {
+    "tiled": {
+      "method": "tiled",
+      "ttft_ms": 5161.424199992325,
+      "elapsed_ms": 5191.930900036823,
+      "ids": [
+        41,
+        32841,
+        151645
+      ],
+      "output": "JADE",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4830285312,
+      "reserved_bytes": 4982833152,
+      "tiled_calls": 896,
+      "retries": 0,
+      "end_temp": 72,
+      "exact": true
+    },
+    "sdpa": {
+      "method": "sdpa",
+      "ttft_ms": 6885.062299959827,
+      "elapsed_ms": 6914.076499990188,
+      "ids": [
+        41,
+        32841,
+        151645
+      ],
+      "output": "JADE",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 5035412992,
+      "reserved_bytes": 5305794560,
+      "tiled_calls": 0,
+      "retries": 0,
+      "end_temp": 73,
+      "exact": true
+    }
+  },
+  "complete": true
+}

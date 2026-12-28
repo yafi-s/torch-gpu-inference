@@ -1,0 +1,332 @@
+{
+  "label": "small-build3",
+  "processes": [
+    {
+      "engine": "vllm",
+      "round": 3,
+      "load_evidence": [
+        "INFO 12-27 10:27:04 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 10:27:05 [base.py:189] Using Transformers modeling backend.",
+        "INFO 12-27 10:27:06 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 10:27:07 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+        "INFO 12-27 10:27:07 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.539040 seconds",
+        "INFO 12-27 10:27:07 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 10:27:12 [backends.py:1122] [backbone] Dynamo bytecode transform time: 4.93 s",
+        "INFO 12-27 10:27:13 [monitor.py:72] [backbone] torch.compile and initial profiling/warmup run together took 5.72 s in total",
+        "INFO 12-27 10:27:13 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+        "INFO 12-27 10:27:14 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.04 GiB"
+      ],
+      "min_system_commit_headroom_mib": 4745.0,
+      "peak_device_used_including_load_mib": 1709.0
+    },
+    {
+      "engine": "torch",
+      "round": 3,
+      "load_evidence": [],
+      "min_system_commit_headroom_mib": 5033.0,
+      "peak_device_used_including_load_mib": 1841.0
+    },
+    {
+      "engine": "vllm",
+      "round": 4,
+      "load_evidence": [
+        "INFO 12-27 10:28:01 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 10:28:01 [base.py:189] Using Transformers modeling backend.",
+        "INFO 12-27 10:28:03 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 10:28:04 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+        "INFO 12-27 10:28:04 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.383231 seconds",
+        "INFO 12-27 10:28:04 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 10:28:09 [backends.py:1122] [backbone] Dynamo bytecode transform time: 4.91 s",
+        "INFO 12-27 10:28:09 [monitor.py:72] [backbone] torch.compile and initial profiling/warmup run together took 5.62 s in total",
+        "INFO 12-27 10:28:09 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+        "INFO 12-27 10:28:10 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.04 GiB"
+      ],
+      "min_system_commit_headroom_mib": 5061.0,
+      "peak_device_used_including_load_mib": 1609.0
+    },
+    {
+      "engine": "torch",
+      "round": 4,
+      "load_evidence": [],
+      "min_system_commit_headroom_mib": 5230.0,
+      "peak_device_used_including_load_mib": 1841.0
+    },
+    {
+      "engine": "vllm",
+      "round": 5,
+      "load_evidence": [
+        "INFO 12-27 10:28:32 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+        "INFO 12-27 10:28:33 [base.py:189] Using Transformers modeling backend.",
+        "INFO 12-27 10:28:34 [flash_attn.py:1292] Using FlashAttention version 2",
+        "INFO 12-27 10:28:35 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+        "INFO 12-27 10:28:35 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.413839 seconds",
+        "INFO 12-27 10:28:35 [monitor.py:48] [backbone] Starting torch.compile",
+        "INFO 12-27 10:28:40 [backends.py:1122] [backbone] Dynamo bytecode transform time: 4.88 s",
+        "INFO 12-27 10:28:41 [monitor.py:72] [backbone] torch.compile and initial profiling/warmup run together took 5.60 s in total",
+        "INFO 12-27 10:28:41 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+        "INFO 12-27 10:28:42 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.04 GiB"
+      ],
+      "min_system_commit_headroom_mib": 5020.0,
+      "peak_device_used_including_load_mib": 1609.0
+    },
+    {
+      "engine": "torch",
+      "round": 5,
+      "load_evidence": [],
+      "min_system_commit_headroom_mib": 5439.0,
+      "peak_device_used_including_load_mib": 1841.0
+    }
+  ],
+  "summary": [
+    {
+      "engine": "vllm",
+      "batch": 1,
+      "length": 128,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 319.4141425126244,
+      "decode_tps": 331.4874152473618,
+      "median_first_ms": 14.164799998980016,
+      "median_last_first_ms": 14.164799998980016,
+      "time_ms": 300.55024998728186,
+      "peak_allocated_mib": 1067.2763671875,
+      "peak_reserved_mib": 1148.0,
+      "peak_device_used_mib": 1609.43359375,
+      "ratio": 1.0,
+      "wins": 0,
+      "round_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_equal": 12,
+      "identical": 12,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "torch",
+      "batch": 1,
+      "length": 128,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 316.8138679377264,
+      "decode_tps": 329.4643250156673,
+      "median_first_ms": 14.530699991155416,
+      "median_last_first_ms": 14.530699991155416,
+      "time_ms": 303.0170500278473,
+      "peak_allocated_mib": 1079.734375,
+      "peak_reserved_mib": 1362.0,
+      "peak_device_used_mib": 1841.43359375,
+      "ratio": 0.9921913426382698,
+      "wins": 1,
+      "round_ratios": [
+        0.993598874984275,
+        0.990404011875103,
+        0.9922472739448487
+      ],
+      "first_equal": 12,
+      "identical": 12,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "vllm",
+      "batch": 1,
+      "length": 512,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 317.71773082711115,
+      "decode_tps": 330.7728673420938,
+      "median_first_ms": 14.932849997421727,
+      "median_last_first_ms": 14.932849997421727,
+      "time_ms": 302.1549999830313,
+      "peak_allocated_mib": 1079.0263671875,
+      "peak_reserved_mib": 1148.0,
+      "peak_device_used_mib": 1609.43359375,
+      "ratio": 1.0,
+      "wins": 0,
+      "round_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_equal": 12,
+      "identical": 12,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "torch",
+      "batch": 1,
+      "length": 512,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 318.1342522788335,
+      "decode_tps": 331.53265327191446,
+      "median_first_ms": 15.200199995888397,
+      "median_last_first_ms": 15.200199995888397,
+      "time_ms": 301.7593999975361,
+      "peak_allocated_mib": 1093.2373046875,
+      "peak_reserved_mib": 1362.0,
+      "peak_device_used_mib": 1841.43359375,
+      "ratio": 1.0013801241095681,
+      "wins": 9,
+      "round_ratios": [
+        1.0009905790589453,
+        1.0006628693451913,
+        1.0067026617964268
+      ],
+      "first_equal": 12,
+      "identical": 11,
+      "same_prefix_mean": 89.41666666666667
+    },
+    {
+      "engine": "vllm",
+      "batch": 1,
+      "length": 2048,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 276.7364545045011,
+      "decode_tps": 328.4305013315813,
+      "median_first_ms": 57.71974998060614,
+      "median_last_first_ms": 57.71974998060614,
+      "time_ms": 346.90045000752434,
+      "peak_allocated_mib": 1079.02783203125,
+      "peak_reserved_mib": 1148.0,
+      "peak_device_used_mib": 1609.43359375,
+      "ratio": 1.0,
+      "wins": 0,
+      "round_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_equal": 12,
+      "identical": 12,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "torch",
+      "batch": 1,
+      "length": 2048,
+      "trials": 12,
+      "requests": 12,
+      "out_tps": 261.6274833339894,
+      "decode_tps": 318.1686386369513,
+      "median_first_ms": 68.3158999599982,
+      "median_last_first_ms": 68.3158999599982,
+      "time_ms": 366.93399999057874,
+      "peak_allocated_mib": 1093.9873046875,
+      "peak_reserved_mib": 1362.0,
+      "peak_device_used_mib": 1841.43359375,
+      "ratio": 0.9456133557510809,
+      "wins": 0,
+      "round_ratios": [
+        0.9451630775506512,
+        0.9447222295049119,
+        0.9486965834690446
+      ],
+      "first_equal": 12,
+      "identical": 12,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "vllm",
+      "batch": 4,
+      "length": 512,
+      "trials": 12,
+      "requests": 48,
+      "out_tps": 1070.217464923488,
+      "decode_tps": 314.9277468286936,
+      "median_first_ms": 53.76770001021214,
+      "median_last_first_ms": 60.37314998684451,
+      "time_ms": 358.8058000023011,
+      "peak_allocated_mib": 1079.02783203125,
+      "peak_reserved_mib": 1148.0,
+      "peak_device_used_mib": 1609.43359375,
+      "ratio": 1.0,
+      "wins": 0,
+      "round_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_equal": 48,
+      "identical": 48,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "torch",
+      "batch": 4,
+      "length": 512,
+      "trials": 12,
+      "requests": 48,
+      "out_tps": 1023.8360808132486,
+      "decode_tps": 288.82044517870713,
+      "median_first_ms": 51.20690001058392,
+      "median_last_first_ms": 71.30059998598881,
+      "time_ms": 375.06589997792616,
+      "peak_allocated_mib": 1093.2373046875,
+      "peak_reserved_mib": 1362.0,
+      "peak_device_used_mib": 1841.43359375,
+      "ratio": 0.957721160155615,
+      "wins": 0,
+      "round_ratios": [
+        0.9525140130737455,
+        0.9582481690422472,
+        0.9504551212656176
+      ],
+      "first_equal": 48,
+      "identical": 42,
+      "same_prefix_mean": 87.22916666666667
+    },
+    {
+      "engine": "vllm",
+      "batch": 8,
+      "length": 128,
+      "trials": 12,
+      "requests": 96,
+      "out_tps": 2212.7007585493093,
+      "decode_tps": 303.7512078753865,
+      "median_first_ms": 31.087050010683015,
+      "median_last_first_ms": 38.40355001739226,
+      "time_ms": 347.08715000306256,
+      "peak_allocated_mib": 1079.02783203125,
+      "peak_reserved_mib": 1148.0,
+      "peak_device_used_mib": 1609.43359375,
+      "ratio": 1.0,
+      "wins": 0,
+      "round_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_equal": 96,
+      "identical": 96,
+      "same_prefix_mean": 96.0
+    },
+    {
+      "engine": "torch",
+      "batch": 8,
+      "length": 128,
+      "trials": 12,
+      "requests": 96,
+      "out_tps": 2282.6103722413536,
+      "decode_tps": 304.68196865172604,
+      "median_first_ms": 23.536949971457943,
+      "median_last_first_ms": 31.888549972791225,
+      "time_ms": 336.4568999968469,
+      "peak_allocated_mib": 1093.25732421875,
+      "peak_reserved_mib": 1362.0,
+      "peak_device_used_mib": 1841.43359375,
+      "ratio": 1.0323820599503992,
+      "wins": 12,
+      "round_ratios": [
+        1.0304195279532329,
+        1.0323820599503992,
+        1.0348375802140979
+      ],
+      "first_equal": 96,
+      "identical": 85,
+      "same_prefix_mean": 88.14583333333333
+    }
+  ]
+}

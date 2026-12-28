@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "device": "NVIDIA GeForce RTX 3070",
+  "capability": "8.6",
+  "device_mib": 8192,
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "rust_page_reuse_tokens": 64,
+  "q4_projection": "passed",
+  "greedy": "passed",
+  "max_abs_against_reconstructed_fp32": {
+    "fp16": 0.0003286600112915039,
+    "int8": 0.00024521350860595703,
+    "int4": 0.0006293058395385742
+  },
+  "model_loaded": false,
+  "kernel_cache": {
+    "enabled": true,
+    "compiled": 9,
+    "stored": 9
+  },
+  "network_required": false
+}

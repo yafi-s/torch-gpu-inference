@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "direct-7b-sliced-vllm-0",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:53:03 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:53:03 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:53:04 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:53:06 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:53:09 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+      "INFO 12-27 09:53:09 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 09:53:09 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.259030 seconds",
+      "INFO 12-27 09:53:10 [kv_cache_utils.py:1200] GPU KV cache size: 4,672 tokens, Maximum concurrency for 4,096 tokens per request: 1.14x",
+      "INFO 12-27 09:53:11 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.03 GiB"
+    ],
+    "min_system_commit_headroom_mib": 1185
+  },
+  {
+    "tag": "direct-7b-sliced-vllm-1",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:57:02 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:57:02 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:57:02 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:57:04 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:57:07 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+      "INFO 12-27 09:57:07 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 09:57:08 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.240014 seconds",
+      "INFO 12-27 09:57:08 [kv_cache_utils.py:1200] GPU KV cache size: 4,672 tokens, Maximum concurrency for 4,096 tokens per request: 1.14x",
+      "INFO 12-27 09:57:09 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.03 GiB"
+    ],
+    "min_system_commit_headroom_mib": 1048
+  },
+  {
+    "tag": "direct-7b-sliced-vllm-2",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:58:41 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:58:41 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:58:42 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:58:43 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:58:47 [utils.py:486]   attention |    28 | FLASH_ATTN              | model.layers.[0-27].self_attn.attn",
+      "INFO 12-27 09:58:47 [utils.py:486]   linear    |   112 | MarlinLinearKernel      | model.layers.[0-27].self_attn.{o_proj,qkv_proj}, model.layers.[0-27].mlp.{down_proj,gate_up_proj}",
+      "INFO 12-27 09:58:47 [model_runner.py:472] Model loading took 5.28 GiB memory and 5.215863 seconds",
+      "INFO 12-27 09:58:47 [kv_cache_utils.py:1200] GPU KV cache size: 4,672 tokens, Maximum concurrency for 4,096 tokens per request: 1.14x",
+      "INFO 12-27 09:58:48 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.03 GiB"
+    ],
+    "min_system_commit_headroom_mib": 1150
+  },
+  {
+    "tag": "direct-small-main-vllm-0",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:46:07 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:46:07 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:46:08 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:46:10 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:46:10 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+      "INFO 12-27 09:46:10 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.245871 seconds",
+      "INFO 12-27 09:46:11 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+      "INFO 12-27 09:46:11 [model_runner.py:1295] Graph capturing finished in 0 secs, took 0.05 GiB"
+    ]
+  },
+  {
+    "tag": "direct-small-main-vllm-1",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:47:04 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:47:04 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:47:04 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:47:06 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:47:07 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+      "INFO 12-27 09:47:07 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.293220 seconds",
+      "INFO 12-27 09:47:07 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+      "INFO 12-27 09:47:08 [model_runner.py:1295] Graph capturing finished in 1 secs, took 0.05 GiB"
+    ]
+  },
+  {
+    "tag": "direct-small-main-vllm-2",
+    "evidence": [
+      "FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.",
+      "INFO 12-27 09:47:30 [scheduler.py:422] Chunked prefill is enabled with max_num_batched_tokens=512.",
+      "WARNING 12-27 09:47:30 [vllm.py:2111] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+      "INFO 12-27 09:47:31 [base.py:189] Using Transformers modeling backend.",
+      "INFO 12-27 09:47:33 [flash_attn.py:1292] Using FlashAttention version 2",
+      "INFO 12-27 09:47:33 [utils.py:486]   attention |    24 | FLASH_ATTN              | model.layers.[0-23].self_attn.attn",
+      "INFO 12-27 09:47:33 [model_runner.py:472] Model loading took 0.92 GiB memory and 2.314975 seconds",
+      "INFO 12-27 09:47:34 [kv_cache_utils.py:1200] GPU KV cache size: 8,192 tokens, Maximum concurrency for 4,096 tokens per request: 2.00x",
+      "INFO 12-27 09:47:35 [model_runner.py:1295] Graph capturing finished in 0 secs, took 0.05 GiB"
+    ]
+  }
+]

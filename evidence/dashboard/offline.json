@@ -1,0 +1,72 @@
+{
+  "exports": [
+    {
+      "size": "7b",
+      "stack": "wave",
+      "rows": 720,
+      "rounds": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "size": "7b",
+      "stack": "original",
+      "rows": 360,
+      "rounds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "size": "7b",
+      "stack": "matched",
+      "rows": 360,
+      "rounds": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "size": "small",
+      "stack": "original",
+      "rows": 180,
+      "rounds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "size": "small",
+      "stack": "matched",
+      "rows": 180,
+      "rounds": [
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "views": 7,
+  "traffic_traces": 27,
+  "matched_long_prompts": 15,
+  "answer_rules": [
+    "strict",
+    "diagnostic"
+  ],
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "replay_advanced": true,
+  "remote_requests": [],
+  "errors": []
+}

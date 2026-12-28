@@ -1,0 +1,220 @@
+{
+  "config": {
+    "dataset": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+    "model": "Qwen2.5-7B-Instruct-AWQ",
+    "seed": 865301,
+    "instructions": {
+      "short": "Solve the math question. Reply with just the final numeric answer. Do not include any explanation.",
+      "detail": "Solve the math question. Explain your reasoning step by step, then give the final numerical answer."
+    },
+    "version": "7ab1af3715684f062fd14f8112ba130f1cba5ed7",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "head": "refine",
+    "math": "stable",
+    "max_tokens": 192,
+    "policy": "fifo",
+    "slots": 8,
+    "chunk": 512,
+    "context": 512,
+    "pages": 48,
+    "page_size": 16,
+    "sharing": false,
+    "packing": true,
+    "vocabulary_source": "checkpoint"
+  },
+  "profiles": {
+    "full": {
+      "trace_seconds": [
+        17.688826100085862,
+        17.534478800022043,
+        18.495938499982003
+      ],
+      "median_seconds": 17.688826100085862,
+      "seconds": 53.71924340008991,
+      "generated": 9493,
+      "median_first_ms": 292.29459998896345,
+      "peak_gap_ms": 72.6719000376761,
+      "waits": 0,
+      "curve": [
+        {
+          "phase": "short",
+          "median_s": 0.4893525000079535,
+          "median_first_ms": 242.08595001255162,
+          "longest_gap_ms": 58.09860001318157,
+          "short": 0,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.4786117000039667,
+          "median_first_ms": 249.80930003221147,
+          "longest_gap_ms": 72.6719000376761,
+          "short": 0,
+          "capped": 0
+        },
+        {
+          "phase": "detail",
+          "median_s": 7.942765099985991,
+          "median_first_ms": 2769.195300003048,
+          "longest_gap_ms": 57.94699996476993,
+          "short": 0,
+          "capped": 20
+        },
+        {
+          "phase": "detail",
+          "median_s": 7.889646499999799,
+          "median_first_ms": 3037.033650005469,
+          "longest_gap_ms": 58.21969994576648,
+          "short": 0,
+          "capped": 22
+        },
+        {
+          "phase": "short",
+          "median_s": 0.44877590000396594,
+          "median_first_ms": 234.43365001003258,
+          "longest_gap_ms": 57.77660000603646,
+          "short": 0,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.4499757000012323,
+          "median_first_ms": 227.07649998483248,
+          "longest_gap_ms": 57.64759995508939,
+          "short": 0,
+          "capped": 0
+        }
+      ]
+    },
+    "elastic": {
+      "trace_seconds": [
+        20.605021699913777,
+        20.95188660005806,
+        20.8367181000649
+      ],
+      "median_seconds": 20.8367181000649,
+      "seconds": 62.39362640003674,
+      "generated": 9493,
+      "median_first_ms": 176.511199970264,
+      "peak_gap_ms": 5125.324999971781,
+      "waits": 15581,
+      "curve": [
+        {
+          "phase": "short",
+          "median_s": 0.37167100002989173,
+          "median_first_ms": 180.7538000284694,
+          "longest_gap_ms": 90.81860003061593,
+          "short": 24,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.39454800001112744,
+          "median_first_ms": 178.57250000815839,
+          "longest_gap_ms": 91.86639997642487,
+          "short": 24,
+          "capped": 0
+        },
+        {
+          "phase": "detail",
+          "median_s": 9.67252899997402,
+          "median_first_ms": 176.511199970264,
+          "longest_gap_ms": 4690.459900011774,
+          "short": 24,
+          "capped": 20
+        },
+        {
+          "phase": "detail",
+          "median_s": 9.681421399989631,
+          "median_first_ms": 176.307900052052,
+          "longest_gap_ms": 5125.324999971781,
+          "short": 24,
+          "capped": 22
+        },
+        {
+          "phase": "short",
+          "median_s": 0.35150579997571185,
+          "median_first_ms": 173.37299999780953,
+          "longest_gap_ms": 92.79680001782253,
+          "short": 24,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.37291550001828,
+          "median_first_ms": 175.84380001062527,
+          "longest_gap_ms": 93.95370003767312,
+          "short": 24,
+          "capped": 0
+        }
+      ]
+    },
+    "adaptive": {
+      "trace_seconds": [
+        16.942955299979076,
+        18.51153570000315,
+        18.317595500091556
+      ],
+      "median_seconds": 18.317595500091556,
+      "seconds": 53.77208650007378,
+      "generated": 9493,
+      "median_first_ms": 254.50544999330305,
+      "peak_gap_ms": 1637.995700002648,
+      "waits": 2135,
+      "curve": [
+        {
+          "phase": "short",
+          "median_s": 0.39178080001147464,
+          "median_first_ms": 279.35814997181296,
+          "longest_gap_ms": 81.66560000972822,
+          "short": 17,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.39456450002035126,
+          "median_first_ms": 203.68295002845116,
+          "longest_gap_ms": 103.50830003153533,
+          "short": 24,
+          "capped": 0
+        },
+        {
+          "phase": "detail",
+          "median_s": 7.982532299996819,
+          "median_first_ms": 172.93850000714883,
+          "longest_gap_ms": 1637.995700002648,
+          "short": 13,
+          "capped": 20
+        },
+        {
+          "phase": "detail",
+          "median_s": 7.86214459995972,
+          "median_first_ms": 3043.7502000131644,
+          "longest_gap_ms": 57.66069999663159,
+          "short": 0,
+          "capped": 22
+        },
+        {
+          "phase": "short",
+          "median_s": 0.45268800004851073,
+          "median_first_ms": 235.51699999370612,
+          "longest_gap_ms": 58.01239999709651,
+          "short": 0,
+          "capped": 0
+        },
+        {
+          "phase": "short",
+          "median_s": 0.3670648999977857,
+          "median_first_ms": 173.76690002856776,
+          "longest_gap_ms": 93.15620001871139,
+          "short": 24,
+          "capped": 0
+        }
+      ]
+    }
+  },
+  "matched": 144,
+  "questions": 144
+}

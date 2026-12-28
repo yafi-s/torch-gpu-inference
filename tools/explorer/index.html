@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Torch GPU Inference · Benchmark explorer</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <svg viewBox="0 0 32 36" width="29" height="33" aria-hidden="true">
+        <path fill="#fa681f" d="M3 26Q-1 18 7 11L20 0q2 6-3 11L8 19q-4 4-2 11Z"/>
+        <path fill="#ff8b3e" d="M8 32q-4-6 2-12l10-9q3-3 3-6 8 7 0 15l-9 8q-3 3-1 7Z"/>
+        <path fill="#ee4916" d="M15 36q-2-3 2-7l9-8q3-3 3-6 7 18-14 21Z"/>
+      </svg>
+      <strong>Torch</strong><span>GPU Inference</span>
+    </div>
+    <a href="replay.html">Open trace replay <svg viewBox="0 0 20 20"><path d="M4 16 16 4m-10 0h10v10"/></svg></a>
+    <button id="download" title="All Torch profiles paired with vLLM across five workloads">
+      <svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Export paired CSV
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to inspect this offline report.</noscript>
+  <div class="intro">
+    <div><div class="kicker">Benchmark explorer <i></i> Windows <i></i> 8 GiB VRAM</div>
+      <h1>Qwen2.5 on one RTX&nbsp;3070</h1></div>
+    <div class="switch" id="model" role="group" aria-label="Checkpoint">
+      <button data-size="7b" aria-pressed="true">7B AWQ</button>
+      <button data-size="small" aria-pressed="false">0.5B</button>
+    </div>
+  </div>
+  <nav aria-label="Experiment">
+    <button data-view="direct" aria-pressed="true">Direct inference</button>
+    <button data-view="traffic" aria-pressed="false">Traffic</button>
+    <button data-view="answers" aria-pressed="false">Answers</button>
+    <button data-view="quality" aria-pressed="false">Precision</button>
+    <button data-view="context" aria-pressed="false">Long context</button>
+    <button data-view="lookup" aria-pressed="false">Prompt lookup</button>
+    <button data-view="http" aria-pressed="false">HTTP comparison</button>
+  </nav>
+  <section id="direct">
+    <div class="comparison">
+      <div id="stack" class="switch" role="group" aria-label="Direct comparison">
+        <button data-stack="wave" aria-pressed="true">Four profiles</button>
+        <button data-stack="matched" aria-pressed="false">Compiled</button>
+        <button data-stack="original" aria-pressed="false">Original</button>
+      </div>
+      <span id="setupNote"></span>
+    </div>
+    <div class="summary">
+      <div>
+        <div class="heading">
+          <h2 id="chartTitle"></h2>
+          <div class="switch" id="metric" role="group" aria-label="Direct metric">
+            <button data-metric="rate" aria-pressed="true">Throughput</button>
+            <button data-metric="first" aria-pressed="false">First token</button>
+          </div>
+        </div>
+        <p id="scope"></p>
+        <div id="legend"></div>
+        <div class="chartHeader"><span>Batch × input</span>
+          <span id="scale"></span>
+          <label class="scaleMode"><input id="perRow" type="checkbox">Scale each row</label>
+        </div>
+        <div id="shapes" role="group" aria-label="Batch size and prompt length"></div>
+        <div id="scopeNote"></div>
+      </div>
+      <aside>
+        <div class="heading">
+          <div id="workload"></div>
+          <select id="profile" aria-label="Torch precision profile">
+            <option value="torch">Speed · INT8 KV</option>
+            <option value="bounded">Bounded · FP16 KV</option>
+            <option value="control">Control · FP16 KV</option>
+          </select>
+        </div>
+        <label id="referenceRow" class="pairRow">Compare with
+          <select id="reference" aria-label="Reference profile">
+            <option value="vllm">vLLM Windows</option>
+            <option value="control">Torch control</option>
+          </select>
+        </label>
+        <div id="readout" aria-live="polite"></div>
+        <div id="launches"></div>
+        <div id="match"></div>
+        <a href="#pairs">Inspect timings and tokens <svg viewBox="0 0 20 20"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+      </aside>
+    </div>
+    <div class="takeaway" id="overall"></div>
+    <div id="boundNote"></div>
+    <section id="pairs">
+      <div class="heading">
+        <h2>Paired trials</h2>
+        <div class="switch" id="launch" role="group" aria-label="Recorded launch round">
+          <button data-run="0" aria-pressed="true">Round 0</button>
+          <button data-run="1" aria-pressed="false">1</button>
+          <button data-run="2" aria-pressed="false">2</button>
+          <button data-run="3" aria-pressed="false">3</button>
+        </div>
+      </div>
+      <p id="trialNote"></p>
+      <div class="scroll"><table id="trials"></table></div>
+      <div class="heading tokenTitle">
+        <h3>Output token IDs</h3>
+        <div class="inputs">
+          <label>Repeat <select id="repeat" aria-label="Repeat"></select></label>
+          <label>Request <select id="request" aria-label="Request"></select></label>
+        </div>
+      </div>
+      <p id="tokenNote"></p>
+      <div id="tokens" tabindex="0" role="group" aria-label="Token positions. Use the arrow keys to inspect."></div>
+      <div id="tokenReadout"></div>
+    </section>
+    <details open>
+      <summary>Execution settings and limits</summary>
+      <div id="protocol"></div>
+    </details>
+  </section>
+  <section id="traffic" hidden>
+    <div class="heading">
+      <h2>Recorded traffic · 7B AWQ</h2>
+      <div class="switch" id="scenarios" role="group" aria-label="Traffic scenario">
+        <button data-scenario="arrivals" aria-pressed="true">Arrivals</button>
+        <button data-scenario="independent" aria-pressed="false">Independent</button>
+        <button data-scenario="shared" aria-pressed="false">Shared</button>
+      </div>
+    </div>
+    <p id="trafficNote"></p>
+    <div class="scroll"><table id="trafficStats" aria-label="Traffic across three rounds"></table></div>
+    <div class="takeaway"><span class="overline">Prefix reuse</span><p id="reuse"></p></div>
+    <div class="heading tokenTitle">
+      <h3>Recorded request timelines</h3>
+      <div id="traceRuns" class="switch" role="group" aria-label="Traffic round">
+        <button data-round="0" aria-pressed="true">Round 1</button>
+        <button data-round="1" aria-pressed="false">2</button>
+        <button data-round="2" aria-pressed="false">3</button>
+      </div>
+    </div>
+    <p id="timingKey"><span>Arrival to first token</span><span>First to final token</span>Choose a row to compare that request.</p>
+    <div id="trafficReadout" aria-live="polite"></div>
+    <div id="timeScale"></div>
+    <div id="timelines" role="group" aria-label="Request timelines"></div>
+    <details open>
+      <summary>How to read the traces</summary>
+      <p>Each engine served the same scheduled prompts in a separate run. All traces started with an empty prefix cache and 2,560 usable positions. The driver recorded returns from each engine step, including any delay between scheduled arrival and submission. The rates include idle gaps. No network was involved.</p>
+      <p>The table reports median output rates and median within-round changes across three rounds. First-token percentiles pool all requests for the scenario. The gap is the longest pause between successive tokens. A request met the illustrative target when its first token arrived within one second and the remaining gaps averaged at most 20 ms. Exact outputs match all 64 vLLM token IDs.</p>
+      <p>Both Torch profiles used tiled prompt attention. The scheduler and precision settings also differ across engines. The shared and independent bursts use different prompt content, so their difference cannot isolate caching alone.</p>
+    </details>
+  </section>
+  <section id="answers" hidden>
+    <div class="heading">
+      <h2>GSM8K answers · 7B AWQ</h2>
+      <div id="rule" class="switch" role="group" aria-label="Answer scoring rule">
+        <button data-rule="strict" aria-pressed="true">Strict · primary</button>
+        <button data-rule="diagnostic" aria-pressed="false">Last number · diagnostic</button>
+      </div>
+    </div>
+    <p>Both local Torch profiles answered the same 1,319 test questions. This experiment did not evaluate vLLM.</p>
+    <div class="summary">
+      <div>
+        <div id="answerRates"></div>
+        <p id="ruleNote"></p>
+        <div id="pairedOutcomes"></div>
+      </div>
+      <aside id="contrast" aria-live="polite"></aside>
+    </div>
+    <div class="takeaway"><span class="overline">Agreement</span><p id="agreement"></p></div>
+    <div class="heading tokenTitle">
+      <h3>Inspect paired answers</h3>
+      <select id="answerFilter" aria-label="Filter paired answers"></select>
+    </div>
+    <p id="answerKey"></p>
+    <div class="scroll"><table id="answerRows" aria-label="Paired numeric answers"></table></div>
+    <div class="heading" id="answerPages">
+      <span id="answerRange" role="status"></span>
+      <div class="inputs"><button id="prevAnswers">← Previous</button><button id="nextAnswers">Next →</button></div>
+    </div>
+    <details>
+      <summary>How the comparison works</summary>
+      <p>Qwen2.5-7B-Instruct-AWQ used greedy decoding with no examples, up to eight active requests and 512 output tokens per question. All responses stopped normally. Control used FP16 KV, the original head and FP32 prompt accumulation. Speed used corrected INT8 KV, 64-row head refinement and segmented FP16 prompt accumulation.</p>
+      <p>The paired bootstrap resampled questions 10,000 times with seed 774913. The percentile interval reflects variation across questions. The strict score had a prespecified tolerance of two percentage points. Public test items may have appeared in training.</p>
+      <p>Numeric records preserve the extracted values and token hashes establish sequence agreement. The underlying responses are unavailable for regrading. See docs/ANSWERS_PROTOCOL.md for the scoring and restart procedures.</p>
+    </details>
+  </section>
+  <section id="other" hidden>
+    <div class="heading">
+      <h2 id="otherTitle"></h2>
+      <div id="phase" class="switch" role="group" aria-label="Teacher-forced phase">
+        <button data-phase="prefill" aria-pressed="true">Prefill</button>
+        <button data-phase="decode" aria-pressed="false">Decode</button>
+      </div>
+    </div>
+    <p id="otherNote"></p>
+    <div id="otherBody"></div>
+  </section>
+  <footer><span id="source"></span><a href="#">Back to top ↑</a></footer>
+</main>
+<script id="data" type="application/json">@DATA@</script>
+<script>@SCRIPT@</script>
+</body>
+</html>

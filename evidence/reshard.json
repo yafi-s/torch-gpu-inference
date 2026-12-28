@@ -1,0 +1,11 @@
+{
+  "model": "Qwen2.5-7B-Instruct-AWQ",
+  "tensors": 731,
+  "bytes": 5570747392,
+  "input_files": 2,
+  "output_files": 32,
+  "group_limit_mib": 128,
+  "largest_file": 1089994888,
+  "identical_payloads": true,
+  "sha256_of_sorted_hashes": "ec1c808da4ce19ed8495e932b959d4c1ec61ebcf58220134183eba7065873ce3"
+}

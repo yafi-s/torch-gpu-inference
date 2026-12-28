@@ -1,0 +1,73 @@
+{
+  "models": {
+    "14b": {
+      "repo": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+      "revision": "539535859b135b0244c91f3e59816150c8056698",
+      "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "files": {
+        "model-00001-of-00003.safetensors": {
+          "bytes": 3988804408,
+          "sha256": "4e874dc3b1febb5b22fe74a8793066ae430d90cdbc51765d0a4eb44a82a1fbbd"
+        },
+        "model-00002-of-00003.safetensors": {
+          "bytes": 3968309440,
+          "sha256": "b3b25da74cc854cdc726956f8152f1dda8519c7bb7d4724ac12c1312463e61c8"
+        },
+        "model-00003-of-00003.safetensors": {
+          "bytes": 2023056736,
+          "sha256": "25b97bf28033ed4560387293ce76bd3dc55a22882fea005a10c137b6478dae85"
+        }
+      }
+    },
+    "small": {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "files": {
+        "model.safetensors": {
+          "bytes": 988097824,
+          "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+        }
+      }
+    },
+    "7b": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+      "revision": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+      "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "files": {
+        "model-00001-of-00002.safetensors": {
+          "bytes": 3996422976,
+          "sha256": "4ad6e70f93823a9228931615e04b5e9293854c236fb4bd5f85e27f3b600605ad"
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 1574406784,
+          "sha256": "920a8cc9d3c81668f18014a69bb041ab8bab22a31640a713f90f5e7580e2f126"
+        }
+      }
+    }
+  },
+  "datasets": {
+    "wikitext-validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "wikitext-test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "gsm8k-test": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+    "gsm8k-train": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+  },
+  "checked": {
+    "direct_files": 58,
+    "direct_groups_including_warmups": 1450,
+    "direct_requests_including_warmups": 4350,
+    "traffic_requests": 504,
+    "windows_by_artifact": {
+      "confirm-7b-control": 16384,
+      "confirm-7b-speed": 16384,
+      "confirm-small-all": 16384,
+      "layer-eval-7b": 16384,
+      "layer-eval-small": 16384,
+      "staging-14b": 1024,
+      "tiled-quality-7b": 16384,
+      "bounded-7b": 16384
+    },
+    "paired_gsm8k_references": 1319,
+    "demand_requests": 432
+  }
+}

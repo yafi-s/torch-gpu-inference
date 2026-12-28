@@ -1,0 +1,58 @@
+{
+  "requests": [
+    {
+      "index": 0,
+      "tenant": "A",
+      "owner": "Helen",
+      "answer": "JADE",
+      "expected": "JADE",
+      "client_first_text_ms": 183.28339996514842,
+      "engine_first_token_ms": 178.66000003414229,
+      "reused": 0,
+      "restored": 0,
+      "usage": {
+        "prompt_tokens": 691,
+        "completion_tokens": 3,
+        "total_tokens": 694
+      }
+    },
+    {
+      "index": 1,
+      "tenant": "A",
+      "owner": "Kiran",
+      "answer": "SILVER",
+      "expected": "SILVER",
+      "client_first_text_ms": 18.445199995767325,
+      "engine_first_token_ms": 17.05790002597496,
+      "reused": 672,
+      "restored": 0,
+      "usage": {
+        "prompt_tokens": 692,
+        "completion_tokens": 4,
+        "total_tokens": 696
+      }
+    },
+    {
+      "index": 2,
+      "tenant": "B",
+      "owner": "Kiran",
+      "answer": "SILVER",
+      "expected": "SILVER",
+      "client_first_text_ms": 185.97999995108694,
+      "engine_first_token_ms": 170.1292999787256,
+      "reused": 0,
+      "restored": 0,
+      "usage": {
+        "prompt_tokens": 692,
+        "completion_tokens": 4,
+        "total_tokens": 696
+      }
+    }
+  ],
+  "results": {
+    "correct": 3,
+    "cold": true,
+    "same_tenant_hit": true,
+    "separate_tenant_cold": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "config": {
+    "version": "42eb14802cc679ec0ed97390a52f34d82ff6915c",
+    "checkpoint": "Qwen2.5-7B-Instruct-AWQ",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.11.0+cu128",
+    "kv": "int8",
+    "kv_bytes": 946649088,
+    "head": "gather",
+    "math": "fp16_64",
+    "graphs": false,
+    "pages": 2001,
+    "page_size": 16,
+    "context": 32016,
+    "layers": 28,
+    "chunk": 512,
+    "limit": 16,
+    "sharing": false,
+    "lookahead": 0
+  },
+  "length": 512,
+  "depth": 0.9,
+  "at": 419,
+  "input": "f1fc8dc65c37ae15ffbbdbc5686e03406739e741464eb137330068faece88ccb",
+  "label": "COBALT",
+  "order": [
+    "sdpa",
+    "tiled"
+  ],
+  "results": {
+    "sdpa": {
+      "method": "sdpa",
+      "ttft_ms": 120.48510002205148,
+      "elapsed_ms": 158.69389998260885,
+      "ids": [
+        8281,
+        33,
+        35830,
+        151645
+      ],
+      "output": "COBALT",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4796727296,
+      "reserved_bytes": 4940890112,
+      "tiled_calls": 0,
+      "retries": 0,
+      "end_temp": 61,
+      "exact": true
+    },
+    "tiled": {
+      "method": "tiled",
+      "ttft_ms": 118.46069997409359,
+      "elapsed_ms": 156.2580000027083,
+      "ids": [
+        8281,
+        33,
+        35830,
+        151645
+      ],
+      "output": "COBALT",
+      "finish": "stop",
+      "base_bytes": 4721191936,
+      "peak_bytes": 4797775872,
+      "reserved_bytes": 4940890112,
+      "tiled_calls": 28,
+      "retries": 0,
+      "end_temp": 61,
+      "exact": true
+    }
+  },
+  "complete": true
+}

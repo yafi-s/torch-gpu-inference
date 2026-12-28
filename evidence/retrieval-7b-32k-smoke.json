@@ -1,0 +1,33 @@
+{
+  "model": "Qwen2.5-7B-Instruct-AWQ",
+  "kv": "int8",
+  "head": "refine",
+  "math": "fp16_64",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "torch": "2.11.0+cu128",
+  "gpu_kv_mib": 902.794921875,
+  "allocated_weights_mib": 3582.7221755981445,
+  "head_host_mib": 1039.5,
+  "gpu_pages": 2001,
+  "chunk": 512,
+  "results": [
+    {
+      "length": 32000,
+      "depth": 0.5,
+      "at": 15990,
+      "expected": "JADE",
+      "output": "JADE",
+      "prompt_sha256": "3132dc73163c907ade1c6c6add70c8ad930f7a1d9e253db598302c134c264b48",
+      "exact": true,
+      "normalized": true,
+      "ttft_ms": 19034.699300013017,
+      "total_ms": 19068.158100009896,
+      "output_tokens": 3,
+      "peak_allocated_mib": 5069.869140625,
+      "peak_reserved_mib": 5244.0,
+      "min_free_mib": 1824.0,
+      "min_host_commit_mib": 848.12109375
+    }
+  ],
+  "retries": 0
+}
